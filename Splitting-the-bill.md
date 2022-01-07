@@ -23,6 +23,7 @@ you're all throwing cash on a pile and use that.
     Expenses:Food:Pizza                         $15.00 ; you're expending money for a pizza
     Assets:Accounts Receivable:Friend A         $15.00 ; you're also paying for friend A
     Assets:Accounts Receivable:Friend B         $15.00 ; and for friend B
+    Assets:Cash                                $-45.00 ; from your wallet
 
 2021-01-02 Evening the odds
     Assets:Cash                                 $15.00 ; to your wallet
