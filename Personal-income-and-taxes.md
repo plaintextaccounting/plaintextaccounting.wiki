@@ -1,24 +1,35 @@
-Some increasingly complex/increasingly "correct" examples of managing your income and personal taxes.
+Some increasingly complex/increasingly "correct" examples of managing
+your income and personal taxes.
 
-## Tracking net income
+## Minimal
 
-This variant notes only actual transfers from and to your bank account. Income is noted as net income. Once a year a final tax calculation is made and a refund or extra bill is received.
+This variant notes only actual transfers from and to your bank account.
+Once a year a final tax payment is made.
 
 ```journal
 ; repeat this every month, or whenever you get paid
 2022-01-01 Your Company
-    Income:Your Company              $-1,500.00
     Assets:Checking                   $1,500.00
+    Income:Your Company              $-1,500.00
 
-; As no taxes were tracked, the final bill is meaningless so an Equity account is used
 2022-08-31 Tax
-    Equity:Tax                          $200.00
+    Expenses:Tax                        $200.00
     Assets:Checking                    $-200.00
 ```
 
-## Tracking gross salary and income taxes
+This method can also be used when tax is withheld on your wages, in
+which case this tracks net income only. The taxes should then go to /
+come from an equity account rather than an expense.
 
-Part of your income is deducted as a withholding tax and kept by the government as a deposit on all taxes to be paid. As this money is technically expended (even though at the time it is not known to what exactly, and there is a chance of receiving a refund) it is put into an Expense account, not an Asset account. Once the final income tax bill is received, the already paid amount can be redistributed into any relevant `Expenses:Taxes` account.
+## Tracking gross salary and withholding on wages
+
+Part of your income is withheld by your employer as a deposit on all
+taxes to be paid. As this money is technically expended (even though
+at the time it is not known to what exactly, and there is a chance of
+receiving a refund) it is put into an Expense account, not an Asset
+account. Once the final tax bill is received, the already paid amount
+can be redistributed into any relevant `Expenses:Taxes` account, or
+partially refunded.
 
 ```journal
 2022-01-01 Your Company
@@ -37,7 +48,11 @@ Part of your income is deducted as a withholding tax and kept by the government 
 
 ## Tracking your entire paycheck
 
-If you want to take it a step further, you can track the entirety of your paychecks, benefits included. Untaxed benefits are simply added on top. You might want to do this if you want to be able to compare different job offers based on their entire compensation package instead of just net salary.
+If you want to take it a step further, you can track the entirety of
+your paychecks, benefits included. Untaxed benefits are simply added
+on top. You might want to do this if you want to be able to compare
+different job offers based on their entire compensation package instead
+of just net salary.
 
 ```journal
 2021-12-30 Salary December 2021
@@ -65,7 +80,12 @@ If you want to take it a step further, you can track the entirety of your payche
 
 ## Tracking Meal Vouchers
 
-Meal vouchers are tax-favorable ways to boost your income, the value is not added to your checking account but to a separate payment card. Furthermore the company _and_ the employee pay a share of this benefit. A small amount is deducted from the paycheck, the company adds a multiple of the employee contribution on top (untaxed) and the final amount is deposited on the payment card.
+Meal vouchers are tax-favorable ways to boost your income, the value
+is not added to your checking account but to a separate payment card.
+Furthermore the company _and_ the employee pay a share of this benefit.
+A small amount is deducted from the paycheck, the company adds a
+multiple of the employee contribution on top (untaxed) and the final
+amount is deposited on the payment card.
 
 ```journal
 2021-12-30 Salary December 2021
