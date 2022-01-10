@@ -1,24 +1,26 @@
-Freelancers and larger businesses send invoices to clients to request payment. 
-You may want to track, eg:
+Businesses send invoices to clients to request payment. You may want to track, eg:
 
 - how much is due to be invoiced
 - how much has been invoiced but not yet paid
 - how much has been invoiced and paid.
 
-How to record invoices and their payments varies depending on whether the business
+How to record invoices and payments varies depending on whether the business
 uses the Accrual or Cash accounting method.
 
 ## With accrual accounting
 
-Revenue is accrued and recorded (and taxed) when the invoice is sent.
+Revenue is recorded (and taxed) in the period when the corresponding goods/services
+are provided - not at the time of payment, which usually happens after some delay.
 The expected payment is tracked as a receivable, which is a type of asset.
 
+An easy time to record revenue is when the invoice (request for payment) is sent:
+
 ```journal
-2020-02-01 * (202002ab) AB Inc. | invoice for work done
+2020-02-01 * (202001ab) AB Inc. | invoice for work done in january
     revenues:consulting:ab     $-1000
     assets:receivable:ab        $1000
 
-2020-02-15 * AB Inc. | receive full payment for 202002ab
+2020-02-15 * AB Inc. | receive full payment for 202001ab
     assets:receivable:ab       $-1000 = $0  ; optional: when paid in full, assert that
     assets:checking             $1000
 ```
@@ -28,18 +30,25 @@ The expected payment is tracked as a receivable, which is a type of asset.
 
 ## With cash accounting
 
-Revenue is recorded only when money is actually received;
-the receivable period (and invoice) are not tracked at all.
-
-However, you may be using cash accounting yet still want to track invoices.
-You can do it by using unbalanced postings:
+Revenue is recorded when money is actually received.
+It's not obvious where to record an invoice:
 
 ```journal
-2020-02-01 * (202002ab) AB Inc. | invoice for work done
-    (assets:receivable:ab)      $1000
+2020-02-15 * AB Inc. | receive full payment
+    revenues:consulting:ab     $-1000
+    assets:checking             $1000
+```
 
-2020-02-15 * AB Inc. | receive full payment for 202002ab
-    (assets:receivable:ab)     $-1000 = $0
+You can do it as follows, while still keeping the accounting equation balanced:
+
+```journal
+2020-02-01 * (202001ab) AB Inc. | invoice for work done in january
+    assets:receivable:ab        $1000
+    equity:receivable          $-1000
+
+2020-02-15 * AB Inc. | receive full payment for 202001ab
+    equity:receivable           $1000
+    assets:receivable:ab       $-1000 = $0
     revenues:consulting:ab     $-1000
     assets:checking             $1000
 ```
@@ -48,14 +57,16 @@ You can do it by using unbalanced postings:
 
 If you're a freelancer in the US, eg, you may be responsible for 
 paying estimated income taxes. Here's the above transaction,
-with additional postings to track tax owed and to save for it:
+with additional postings to track and save for tax owed:
 
 ```journal
-2020-02-15 * AB Inc. | receive full payment for 202002ab
-    (assets:receivable:ab)     $-1000 = $0
+2020-02-15 * AB Inc. | receive full payment for 202001ab and save estimated tax
+    equity:receivable           $1000
+    assets:receivable:ab       $-1000 = $0
     revenues:consulting:ab     $-1000
-    (liabilities:tax:us:2020)   $-150  ; estimate new taxes owed, eg 15% 
-    assets:checking:tax:us:2020  $150  ; save that amount (virtually) for future tax payment
+    equity:payable:us:2020       $150  ; estimate new tax owed, eg 15% 
+    liabilities:tax:us:2020     $-150
+    assets:checking:tax:us:2020  $150  ; save that amount (in a virtual subaccount)
     assets:checking              $850
 ```
 
