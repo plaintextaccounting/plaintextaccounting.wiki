@@ -22,6 +22,8 @@ The expected payment is tracked as a receivable, which is a type of asset.
     assets:receivable:ab       $-1000 = $0  ; optional: when paid in full, assert that
     assets:checking             $1000
 ```
+![](https://img.shields.io/badge/hledger-1.24.1-brightgreen.svg)
+![](https://img.shields.io/badge/ledger-3.2.1-brightgreen.svg)
 
 ## With cash accounting
 
@@ -60,3 +62,7 @@ with additional postings to track tax owed and to save for it:
 - https://en.wikipedia.org/wiki/Basis_of_accounting
 - https://plaintextaccounting.org/#invoicing
 - https://github.com/simonmichael/hledger/tree/master/examples/invoicing
+
+Examples tested with:
+![](https://img.shields.io/badge/hledger-1.24.1-brightgreen.svg)
+![](https://img.shields.io/badge/ledger-3.2.1-brightgreen.svg)
