@@ -52,7 +52,7 @@ with additional postings to track tax owed and to save for it:
     (assets:receivable:ab)     $-1000 = $0
     revenues:consulting:ab     $-1000
     (liabilities:tax:us:2020)   $-150  ; estimate new taxes owed, eg 15% 
-    assets:checking:tax:us:2020  $150  ; save that amount for future tax payment
+    assets:checking:tax:us:2020  $150  ; save that amount (virtually) for future tax payment
     assets:checking              $850
 ```
 
