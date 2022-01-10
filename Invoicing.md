@@ -21,7 +21,7 @@ An easy time to record revenue is when the invoice (request for payment) is sent
     assets:receivable:ab        $1000
 
 2020-02-15 * AB Inc. | receive full payment for 202001ab
-    assets:receivable:ab       $-1000 = $0  ; optional: when paid in full, assert that
+    assets:receivable:ab       $-1000 ;= $0  ; optional: when paid in full, assert that
     assets:checking             $1000
 ```
 <!-- mockup for badges that could be added by a lint tool. Per example might be too much. -->
@@ -48,7 +48,7 @@ You can do it as follows, while still keeping the accounting equation balanced:
 
 2020-02-15 * AB Inc. | receive full payment for 202001ab
     equity:receivable           $1000
-    assets:receivable:ab       $-1000 = $0
+    assets:receivable:ab       $-1000 ;= $0
     revenues:consulting:ab     $-1000
     assets:checking             $1000
 ```
@@ -62,7 +62,7 @@ with additional postings to track and save for tax owed:
 ```journal
 2020-02-15 * AB Inc. | receive full payment for 202001ab and save estimated tax
     equity:receivable           $1000
-    assets:receivable:ab       $-1000 = $0
+    assets:receivable:ab       $-1000 ;= $0
     revenues:consulting:ab     $-1000
     equity:payable:us:2020       $150  ; estimate new tax owed, eg 15% 
     liabilities:tax:us:2020     $-150
