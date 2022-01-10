@@ -31,3 +31,28 @@ Buying a car or a house? You're probably getting a loan.
     Assets:Checking                         $-500.00
 
 ; repeat above transaction every month, possibly with varying payment
+```
+
+### Tracking a property's value
+
+```journal
+2019/01/01 Buy House
+    Assets:House                                      $500,000.00
+    Liabilities:Mortgage
+
+2019/02/01 Mortgage Payment
+    Liabilities:Mortgage                                $1,000.00
+    Expenses:Interest:Real Estate                         $833.33
+    Assets:Cash                                         $-1833.33
+
+2019/03/01 Mortgage Payment
+    Liabilities:Mortgage                                $1,002.00
+    Expenses:Interest:Real Estate                         $831.33
+    Assets:Cash                                         $-1833.33
+
+; Adjust the house's value based on current price estimates
+2019/03/15 Zillow Price Estimate
+    Assets:House                                                  = $505,000.00
+    Equity:Unrealized Gains
+```
+
