@@ -1,3 +1,5 @@
+<img src="pta-avatar.jpg" width=200 align="right">
+
 This wiki is an ever-growing repository of small plain text accounting examples, complementing **[plaintextaccounting.org](https://plaintextaccounting.org)**.
 
 Trying to figure out the right bookkeeping entries for a situation ? Check the **Pages** list for one matching your need.
