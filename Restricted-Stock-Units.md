@@ -32,4 +32,5 @@
 ## Resources 
 
 [Investopedia Definition](https://www.investopedia.com/terms/r/restricted-stock-unit.asp)
+
 [Stock Vesting in Beancount](https://beancount.github.io/docs/stock_vesting_in_beancount.html)
