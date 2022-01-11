@@ -1,6 +1,6 @@
 This wiki is an ever-growing repository of small plain text accounting examples, complementing **[plaintextaccounting.org](https://plaintextaccounting.org)**.
 
-Trying to figure out the right bookkeeping entries for a situation ? Check the Pages list for one matching your need.
+Trying to figure out the right bookkeeping entries for a situation ? Check the **Pages** list for one matching your need.
 
 In a situation not listed? [Ask us](https://plaintextaccounting.org/#mail-listsirc).
 
