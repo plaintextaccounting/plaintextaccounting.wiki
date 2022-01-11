@@ -18,7 +18,7 @@ Maintenance is coordinated in the [#plaintextaccounting](https://plaintextaccoun
 Current vision (2022):
 - a page for each common transaction or situation
 - showing example journal entries, variations and alternative techniques
-- ready to use with one or more of the [PTA tools](https://plaintextaccounting.org/#plain-text-accounting-apps), ideally all of the big three (Ledger, hledger, Beancount)
+- ready to use with one or more of the [PTA tools](https://plaintextaccounting.org/#plain-text-accounting-apps) (showing each tool's variant variations is welcome, but not required)
 - automatically tested against tools' current release (some day)
 - crowd-sourced, human-organised, kept clean
 - relatively stable urls/ids, easily referenceable from chat rooms, docs and software
