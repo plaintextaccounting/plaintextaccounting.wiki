@@ -8,6 +8,11 @@ Not using plain text accounting software ? You might still find it useful to see
 
 ## About this wiki
 
+Being hosted within plaintextaccounting.org's github pages repo, the wiki urls are somewhat long. You can use `https://wiki.plaintextaccounting.org/PAGE` as a shortcut, eg to jump to a page any of these will work: \
+[wiki.plaintextaccounting.org/Borrowing-and-Lending](https://wiki.plaintextaccounting.org/Borrowing-and-Lending) \
+[wiki.plaintextaccounting.org/borrowing-and-lending](https://wiki.plaintextaccounting.org/borrowing-and-lending) \
+<a href="https://wiki.plaintextaccounting.org/borrowing and lending">wiki.plaintextaccounting.org/borrowing and lending</a>
+
 Maintenance is coordinated in the [#plaintextaccounting](https://plaintextaccounting.org/#mail-listsirc) chat room on Matrix/Libera.chat. All help is welcome.
 
 Current vision (2022):
