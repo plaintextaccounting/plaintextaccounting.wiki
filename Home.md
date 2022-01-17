@@ -1,16 +1,21 @@
 <img src="pta-avatar.jpg" width=200 align="right">
 
-This wiki is an ever-growing repository of small plain text accounting examples, complementing **[plaintextaccounting.org](https://plaintextaccounting.org)**.
+This wiki is an ever-growing repository of small plain text accounting examples and tips,
+complementing **[plaintextaccounting.org](https://plaintextaccounting.org)**.
 
-Trying to figure out the right bookkeeping entries for a situation ? Check the **Pages** list for one matching your need.
+Trying to figure out the right bookkeeping entries for a situation ? 
+Check the **Pages** list for one matching your need, or [ask us](https://plaintextaccounting.org/#mail-listsirc).
 
-In a situation not listed? [Ask us](https://plaintextaccounting.org/#mail-listsirc).
+More tips:
+[[Don’t Sink Your First Attempts at Plaintext Accounting]].
 
-Not using plain text accounting software ? You might still find it useful to see double-entry bookkeeping transactions in the intuitive [PTA notation](https://plaintextaccounting.org/quickref).
+Not using plain text accounting software ? You might still find it useful to see double-entry bookkeeping transactions in the [PTA notation](https://plaintextaccounting.org/quickref).
 
 ## About this wiki
 
-Being hosted within plaintextaccounting.org's github pages repo, the wiki urls are somewhat long. You can use `https://wiki.plaintextaccounting.org/PAGE` as a shortcut, eg to jump to a page any of these will work: \
+This wiki's repo is <https://github.com/plaintextaccounting/plaintextaccounting/wiki>.
+
+`https://wiki.plaintextaccounting.org/PAGE` works as a shortcut, eg any of these will work: \
 [wiki.plaintextaccounting.org/Borrowing-and-Lending](https://wiki.plaintextaccounting.org/Borrowing-and-Lending) \
 [wiki.plaintextaccounting.org/borrowing-and-lending](https://wiki.plaintextaccounting.org/borrowing-and-lending) \
 <a href="https://wiki.plaintextaccounting.org/borrowing and lending">wiki.plaintextaccounting.org/borrowing and lending</a>
