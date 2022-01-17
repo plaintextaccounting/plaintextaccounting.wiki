@@ -8,7 +8,7 @@ Check the **Pages** list for one matching your need, or
 [ask us](https://plaintextaccounting.org/#newsdiscussion).
 
 More tips:
-[[Don’t Sink Your First Attempts at Plaintext Accounting]].
+[[Don't Sink Your First Attempts at Plaintext Accounting]].
 
 Not using plain text accounting software ? You might still find it useful to see double-entry bookkeeping transactions in the [PTA notation](https://plaintextaccounting.org/quickref).
 
