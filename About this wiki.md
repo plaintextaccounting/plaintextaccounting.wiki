@@ -15,7 +15,7 @@ Current goals (2022):
 Shortcut urls:
 `https://wiki.plaintextaccounting.org[/PAGE]` works as a shortcut, and the Github wiki is case- and space/hypen-insensitive, so eg any of these will work: \
 [wiki.plaintextaccounting.org](https://wiki.plaintextaccounting.org) \
-[wiki.plaintextaccounting.org/borrowing and lending](https://wiki.plaintextaccounting.org/borrowing and lending) \
+<a href="https://wiki.plaintextaccounting.org/borrowing and lending">wiki.plaintextaccounting.org/borrowing and lending</a> \
 [wiki.plaintextaccounting.org/Borrowing-and-Lending](https://wiki.plaintextaccounting.org/Borrowing-and-Lending) 
 
 Both VS Code and Obsidian work well for editing this wiki locally. 
