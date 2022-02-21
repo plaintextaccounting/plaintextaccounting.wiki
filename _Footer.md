@@ -1,4 +1,4 @@
-[[About this wiki]].
-shortcut: <tt>wiki.plaintextaccounting.org/PAGE</tt>.
-chat: [#plaintextaccounting](https://plaintextaccounting.org/#newsdiscussion).
-site: <a href="https://plaintextaccounting.org">plaintextaccounting.org</a>
+[[About this wiki]] |
+shortcut: <tt>wiki.plaintextaccounting.org/PAGE</tt> |
+chat: [#plaintextaccounting](https://plaintextaccounting.org/#newsdiscussion) |
+main site: <a href="https://plaintextaccounting.org">plaintextaccounting.org</a>
