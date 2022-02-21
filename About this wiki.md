@@ -19,8 +19,10 @@ Shortcut urls:
 <a href="https://wiki.plaintextaccounting.org/borrowing and lending">wiki.plaintextaccounting.org/borrowing and lending</a>
 
 Both VS Code and Obsidian work well for editing this wiki locally. 
-See the repo URL in the sidebar, eg:\
-`git clone https://github.com/plaintextaccounting/plaintextaccounting.wiki.git`
+See the repo URL in the sidebar, eg:
+```shell
+$ git clone https://github.com/plaintextaccounting/plaintextaccounting.wiki.git
+```
 
 Obsidian's `[[Wiki Links]]` are compatible enough with Github's to be useful. Note:
 - Obsidian creates spaced page names and Github creates hyphenated-page-names by default. 
