@@ -20,8 +20,8 @@ Shortcut urls:
 
 Both VS Code and Obsidian work well for editing this wiki locally. 
 See the repo URL in the sidebar, eg:
-```shell
-$ git clone https://github.com/plaintextaccounting/plaintextaccounting.wiki.git
+```
+git clone https://github.com/plaintextaccounting/plaintextaccounting.wiki.git
 ```
 
 Obsidian's `[[Wiki Links]]` are compatible enough with Github's to be useful. Note:
