@@ -1,4 +1,4 @@
-This wiki complements the [plaintextaccounting.org](https://plaintextaccounting.org) static site. The balance of content between these is TBD/evolving. 
+This wiki complements the [plaintextaccounting.org](https://plaintextaccounting.org) static site. The balance of content between these is TBD/evolving. (2022-02 announcement: [ledger](https://groups.google.com/g/ledger-cli/c/-ylWBNTUC9Q), [beancount](https://groups.google.com/g/beancount/c/_xtg1XVbbCk), [hledger](https://groups.google.com/g/hledger/c/bLxVpYEklk4) lists)
 
 Maintenance of both is coordinated in the [#plaintextaccounting chat room](https://plaintextaccounting.org/#newsdiscussion) on Matrix/Libera.chat, led by Simon Michael. All help is welcome!
 
