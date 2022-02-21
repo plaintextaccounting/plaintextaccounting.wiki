@@ -13,10 +13,10 @@ Current goals (2022):
 - appropriate combined use of reader-friendly plaintextaccounting.org site and editor-friendly github wiki
 
 Shortcut urls:
-`https://wiki.plaintextaccounting.org/PAGE` works as a shortcut, eg any of these will work: \
+`https://wiki.plaintextaccounting.org[/PAGE]` works as a shortcut, and the Github wiki is case- and space/hypen-insensitive, so eg any of these will work: \
+[wiki.plaintextaccounting.org](https://wiki.plaintextaccounting.org) \
+[wiki.plaintextaccounting.org/borrowing and lending](https://wiki.plaintextaccounting.org/borrowing and lending) 
 [wiki.plaintextaccounting.org/Borrowing-and-Lending](https://wiki.plaintextaccounting.org/Borrowing-and-Lending) \
-[wiki.plaintextaccounting.org/borrowing-and-lending](https://wiki.plaintextaccounting.org/borrowing-and-lending) \
-<a href="https://wiki.plaintextaccounting.org/borrowing and lending">wiki.plaintextaccounting.org/borrowing and lending</a>
 
 Both VS Code and Obsidian work well for editing this wiki locally. 
 See the repo URL in the sidebar, eg:
