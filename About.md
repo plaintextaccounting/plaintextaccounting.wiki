@@ -1,6 +1,6 @@
-This wiki complements the [plaintextaccounting.org](https://plaintextaccounting.org) static site, managed by Simon Michael. The balance of content between these is TBD/evolving. 
+This wiki complements the [plaintextaccounting.org](https://plaintextaccounting.org) static site. The balance of content between these is TBD/evolving. 
 
-Maintenance of both is coordinated in the [#plaintextaccounting chat room](https://plaintextaccounting.org/#newsdiscussion) on Matrix/Libera.chat. All help is welcome!
+Maintenance of both is coordinated in the [#plaintextaccounting chat room](https://plaintextaccounting.org/#newsdiscussion) on Matrix/Libera.chat, led by Simon Michael. All help is welcome!
 
 Current goals (2022):
 - a page for each common transaction or situation
