@@ -1,4 +1,4 @@
-You can track time using the standard PTA journal format. Eg with h/ledger, using unbalanced postings for convenience:
+You can track time using the standard PTA journal format. Eg with h/ledger, using non-balanced postings for convenience:
 
 ```journal
 2022-01-01
