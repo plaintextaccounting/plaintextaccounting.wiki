@@ -1,4 +1,4 @@
-You can track time with the journal format, supported by all PTA tools. Eg with h/ledger, using unbalanced postings:
+You can track time using the standard PTA journal format. Eg with h/ledger, using unbalanced postings for convenience:
 
 ```journal
 2022-01-01
@@ -7,7 +7,7 @@ You can track time with the journal format, supported by all PTA tools. Eg with 
    (time:play)   2.5h
 ```
 
-You can use the timeclock format supported by Ledger and hledger, which tracks clock-in/clock-out precisely:
+Or timeclock format, supported by Ledger and hledger, which tracks clock-in/clock-out precisely:
 
 ```timeclock
 i 2009/03/27 09:00:00 projects:a
@@ -18,7 +18,7 @@ i 2009/04/02 09:00:00 projects:b
 o 2009/04/02 17:00:34
 ```
 
-You can use the timedot format supported by hledger, easier for approximate/retroactive time logging (each dot is a quarter hour):
+Or timedot format, supported by hledger, which is convenient for approximate/retroactive time logging (each dot is a quarter hour):
 
 ```timedot
 2016/2/1
