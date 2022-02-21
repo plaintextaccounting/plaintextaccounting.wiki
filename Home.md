@@ -17,4 +17,4 @@ To access this wiki,
 [wiki.plaintextaccounting.org/borrowing-and-lending](https://wiki.plaintextaccounting.org/borrowing-and-lending) \
 <a href="https://wiki.plaintextaccounting.org/borrowing and lending">wiki.plaintextaccounting.org/borrowing and lending</a>
 
-More [about this wiki](About.md).
+More [[about this wiki]].
