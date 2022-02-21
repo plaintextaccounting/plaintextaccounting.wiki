@@ -1,6 +1,6 @@
 <img src="pta-avatar.jpg" width=200 align="right">
 
-This wiki is an ever-growing repository of small plain text accounting examples and tips,
+This wiki is a growing repository of plain text accounting journal entries and small examples for all PTA tools,
 complementing **[plaintextaccounting.org](https://plaintextaccounting.org)** ([[About|About this wiki]]).
 
 Trying to figure out the right bookkeeping entries for a situation ? 
