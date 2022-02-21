@@ -22,7 +22,7 @@ With beancount:
    Equity:Time
 ```
 
-Or timeclock format (Ledger, hledger), which tracks clock-in/clock-out precisely:
+Or timeclock format ([Ledger](https://www.ledger-cli.org/3.0/doc/ledger3.html#Time-Keeping), [hledger](https://hledger.org/hledger.html#timeclock)), which tracks clock-in/clock-out precisely:
 
 ```timeclock
 i 2009/03/27 09:00:00 projects:a
@@ -33,7 +33,7 @@ i 2009/04/02 09:00:00 projects:b
 o 2009/04/02 17:00:34
 ```
 
-Or timedot format (hledger), good for approximate/visual time logging (each dot is a quarter hour):
+Or timedot format ([hledger](https://hledger.org/hledger.html#timeclock)), good for approximate/visual time logging (each dot is a quarter hour):
 
 ```timedot
 2016/2/1
