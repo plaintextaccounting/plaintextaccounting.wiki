@@ -9,27 +9,24 @@ Check here for a page matching your need, or ask for it in the
 
 Not using plain text accounting software ? You might still find it useful to see double-entry bookkeeping transactions in the [PTA notation](https://plaintextaccounting.org/quickref).
 
-Here's a rough list of topics covered:
+Here's a rough list of topics covered and needed:
 
 - [[Borrowing and Lending]]
+- [[Budgeting]]
+- [[Depreciation]]
+- [[Forecasting]]
 - [[Inventory]]
 - [[Investing and trading]]
   - [[Restricted Stock Units]]
 - [[Invoicing]]
 - [[Mortgages]]
+- [[Multiple currencies]]
+- [[Non-profit accounting]]
 - [[Shared expenses]]
   - [[Splitting Rent and Utilities]]
   - [[Splitting the bill]]
 - [[Taxes]]
   - [[Personal income and taxes]]
-
- and needed:
-
-- [[Budgeting]]
-- [[Depreciation]]
-- [[Forecasting]]
-- [[Multiple currencies]]
-- [[Non-profit accounting]]
 - [[Time tracking]]
 - [[Trip expenses]]
 
