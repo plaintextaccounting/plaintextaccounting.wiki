@@ -17,3 +17,10 @@ Shortcut urls:
 [wiki.plaintextaccounting.org/Borrowing-and-Lending](https://wiki.plaintextaccounting.org/Borrowing-and-Lending) \
 [wiki.plaintextaccounting.org/borrowing-and-lending](https://wiki.plaintextaccounting.org/borrowing-and-lending) \
 <a href="https://wiki.plaintextaccounting.org/borrowing and lending">wiki.plaintextaccounting.org/borrowing and lending</a>
+
+Both VS Code and Obsidian work very well for editing this wiki locally. 
+
+Obsidian's `[[Wiki Links]]` are compatible enough with Github's to be useful. Some things to watch out for:
+- Alternate link text has a different order in each: Obsidian uses `[[PAGE|LINKTEXT]]`, Github uses `[[LINKTEXT|PAGE]]`.
+- Obsidian creates spaced page names and Github creates hyphenated-page-names by default. 
+  Spaced page names work fine on Github so it might be preferable to use those for most efficient local editing.
