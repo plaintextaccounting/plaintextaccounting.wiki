@@ -33,3 +33,10 @@ Here's a rough list of topics covered and needed:
 Other things in this wiki:
 
 - [[Don't Sink Your First Attempts at Plaintext Accounting]].
+
+Similar lists elsewhere:
+
+- https://plaintextaccounting.org/#common-tasks
+- https://beancount.github.io/docs/command_line_accounting_cookbook.html
+- https://hledger.org/cookbook.html
+- https://github.com/ledger/ledger/wiki
