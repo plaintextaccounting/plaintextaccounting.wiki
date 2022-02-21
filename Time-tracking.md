@@ -2,9 +2,9 @@ You can track time with the journal format, supported by all PTA tools. Eg with 
 
 ```journal
 2022-01-01
-   (time:work)   2
-   (time:rest)   2
-   (time:play)   2
+   (time:work)   2h
+   (time:rest)   1.5h
+   (time:play)   2.5h
 ```
 
 You can use the timeclock format supported by Ledger and hledger, which tracks clock-in/clock-out precisely:
