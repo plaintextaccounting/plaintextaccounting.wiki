@@ -30,6 +30,6 @@ Here's a rough list of topics covered and needed:
 - [[Time tracking]]
 - [[Trip expenses]]
 
-More tips:
+Other things in this wiki:
 
 - [[Don't Sink Your First Attempts at Plaintext Accounting]].
