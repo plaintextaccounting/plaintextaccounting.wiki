@@ -11,3 +11,27 @@ Not using plain text accounting software ? You might still find it useful to see
 
 More tips:
 [[Don't Sink Your First Attempts at Plaintext Accounting]].
+
+Here's a rough list of topics covered:
+
+- [[Borrowing and Lending]]
+- [[Inventory]]
+- [[Invoicing]]
+- [[Mortgages]]
+- [[Taxes]]
+  - [[Personal income and taxes]]
+- [[Investing and trading]]
+  - [[Restricted Stock Units]]
+- [[Shared expenses]]
+  - [[Splitting Rent and Utilities]]
+  - [[Splitting the bill]]
+
+ and needed:
+
+- [[Budgeting]]
+- [[Depreciation]]
+- [[Forecasting]]
+- [[Multiple currencies]]
+- [[Non-profit accounting]]
+- [[Time tracking]]
+- [[Trip expenses]]
