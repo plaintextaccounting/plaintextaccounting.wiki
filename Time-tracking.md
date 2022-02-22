@@ -11,7 +11,7 @@ You can track time in the usual journal format. Eg with h/ledger, using non-bala
 Strict version, disallowing undeclared accounts/commodities:
 
 ```journal
-# a.journal
+# b.journal
 commodity h
 account time:work
 account time:rest
@@ -23,10 +23,10 @@ account time:play
    (time:play)   2.5h
 ```
 ```cli
-$ ledger -f a.journal --pedantic bal
+$ ledger -f b.journal --pedantic bal
 ```
 ```cli
-$ hledger -f a.journal -s bal
+$ hledger -f b.journal -s bal
 ```
 
 With beancount (always strict):
