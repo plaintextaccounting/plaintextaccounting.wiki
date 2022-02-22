@@ -39,3 +39,11 @@ Obsidian's `[[Wiki Links]]` are compatible enough with Github's to be useful. No
 A current goal for this wiki is to collect concise useful example journal entries for all common accounting situations.
 These are organized into topic pages which get linked on [[Home]].
 On these pages, focus on showing example journal entries, optionally with links to longer / related content at the end ("See also"). Inline discussion is ok too when needed.
+
+Try to make examples reasonably reproducible.
+
+In example data blocks, it might be useful to note a filename as a comment on the first line,
+and to keep filenames unique within the page. 
+This gives example commands something to reference,
+facilitates trying out and comparing variations,
+and could help automated testing in future.
