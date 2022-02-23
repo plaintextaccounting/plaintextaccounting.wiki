@@ -38,12 +38,28 @@ Obsidian's `[[Wiki Links]]` are compatible enough with Github's to be useful. No
 
 A current goal for this wiki is to collect concise useful example journal entries for all common accounting situations.
 These are organized into topic pages which get linked on [[Home]].
-On these pages, focus on showing example journal entries, optionally with links to longer / related content at the end ("See also"). Inline discussion is ok too when needed.
+On these pages, try to prioritise showing example journal entries,
+with links to longer / related content at the end ("See also"). 
 
 Try to make examples reasonably reproducible.
 
-In example data blocks, it might be useful to note a filename as a comment on the first line,
-and to keep filenames unique within the page. 
-This gives example commands something to reference,
-facilitates trying out and comparing variations,
-and could help automated testing in future.
+In example data blocks, it can be useful to 
+
+- note the file type (data format) after the opening triple backticks. 
+  This helps activate appropriate highlighting on Github (now or in future)
+  and can be helpful for automation.
+  Some useful types: 
+  - `journal` - generic journal file (likely compatible with ledger, hledger, ...)
+  - `ledger` - ledger-specific journal file (optional)
+  - `hledger` - hledger-specific journal file (optional)
+  - `beancount` - beancount journal file
+  - `timeclock` - timeclock file
+  - `timedot` - timedot file
+  - `csv`, `ssv`, `tsv` - comma, semicolon, or tab-separated values
+  - `rules` - hledger CSV rules file, ...
+  - `abandon`, `tackler`, `nledger`, ... ?
+
+- note a filename as a comment on the first line, and keep filenames unique within the page. 
+  This gives example commands something to reference,
+  helps users trying out the variations,
+  and helps example testing with the `test` script.
