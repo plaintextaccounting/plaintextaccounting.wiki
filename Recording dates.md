@@ -75,6 +75,7 @@ Downsides:
 - For important transactions that will take a long time to clear/get paid off, track the amount with a *pending account* (an "accounts payable" liability, or "accounts receivable" asset).
 - For transactions that clear relatively quickly, add a *posting date* on the account that clears later.
 - For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's).
+- If you like the effective/secondary date feature, that's another option.
 
 ## What if a transaction's dates fall in different files ?
 If you split your journal file by year, you might make a purchase at year end that clears in the next year. 
