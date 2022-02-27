@@ -104,9 +104,9 @@ or a custom tag:
 ```
 
 ### Summary
+- For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's). Optionally add a note for your information.
 - For important transactions that will take a long time to clear/get paid off, track the amount with a *pending account* (an "accounts payable" liability, or "accounts receivable" asset).
-- For transactions that clear relatively quickly, add a *posting date* on the account that clears later.
-- For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's).
+- For transactions that clear relatively quickly, h/ledger users can add a *posting date* on the account that clears later.
 - If you like the effective/secondary date feature, that's also available in h/ledger.
 
 ## What if a transaction's dates fall in different files ?
