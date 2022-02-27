@@ -18,8 +18,8 @@ You should decide which dates matter to you and how accurate you need to be.  Do
 
 ## How to record multiple dates ?
 Say you had a medical expense on Jan 1st, and it clears on Jan 8th. Here are three common ways to handle it. TLDR: 
-- For important transactions that will take a long time to clear/get paid off, track the amount as a "pending" asset or liability.
-- For transactions that clear relatively quickly, record the clearing date just on the account that clears later.
+- For important transactions that will take a long time to clear/get paid off, track the amount with a *pending account* (an "accounts payable" liability, or "accounts receivable" asset).
+- For transactions that clear relatively quickly, add a *posting date* on the account that clears later.
 - For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's).
 
 ### Pending account
@@ -58,22 +58,24 @@ Downsides:
 - Between 2022-01-01 and 2022-01-08 above, money is "in limbo" and the accounting equation will not be balanced.
 - This is not part of traditional double entry bookkeeping.
 
-### Auxiliary/effective/secondary date
+### Effective/auxiliary/secondary date
 ```journal
 2022-01-01=2022-01-08
     assets:checking       -50
     expenses:health        50
 ```
-The first date, left of the equals sign, is the primary transaction date. The second date, right of the equals sign, is called auxiliary or effective date by Ledger, or secondary date by hledger. Reports will use the primary date by default, or the other date when using the `--aux-date`/`--effective` flag (with hledger the preferred flag is `--date2`). The interpretation of these flags and dates is up to you.
+The first date, left of the equals sign, is the primary transaction date. The second date, right of the equals sign, is called effective or auxiliary date by Ledger, or secondary date by hledger. Reports will use the primary date by default, or the other date when using the `--effective`/`--aux-date` flag (with hledger the preferred flag is `--date2`). The interpretation of these flags and dates is up to you.
 
 Downsides:
-- The interpretation of these flags and dates is up to you. Others will use them differently.
+- The interpretation of these flags and dates is up to you. Others will interpret them differently.
 - They split reports into two modes; you must remember to use the right flag.
 - This feature may or may not combine as you want with all other features (auto postings..).
 - This is not part of traditional double entry bookkeeping.
 
 ## What if a transaction's dates fall in different files ?
-If you split your journal file by year, you might make a purchase at year end that clears in the next year. This can complicate your end-of-year closing balances / start-of-year opening balances. Use a pending account for this case.
+If you split your journal file by year, you might make a purchase at year end that clears in the next year. 
+This can complicate your end-of-year closing balances / start-of-year opening balances. 
+Use a pending account in this situation.
 
 ```journal
 ; 2021.journal
@@ -99,3 +101,9 @@ If you split your journal file by year, you might make a purchase at year end th
     assets:checking       -50
     liabilities:doctor     50 = 0
 ```
+
+## See also
+- https://www.ledger-cli.org/3.0/doc/ledger3.html#Effective-Dates
+- https://hledger.org/hledger.html#secondary-dates
+- https://hledger.org/hledger.html#posting-dates
+- https://hledger.org/hledger.html#close-and-balance-assertions
