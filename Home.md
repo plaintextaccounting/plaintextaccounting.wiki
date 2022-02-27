@@ -20,6 +20,7 @@ Here's a rough list of topics covered and needed:
 - [[Investing and trading]]
   - [[Restricted Stock Units]]
 - [[Invoicing]]
+- [[Recording dates]]
 - [[Mortgages]]
 - [[Multiple currencies]]
 - [[Non-profit accounting]]
