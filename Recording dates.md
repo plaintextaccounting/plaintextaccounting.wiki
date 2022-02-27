@@ -51,6 +51,11 @@ hledger: either the above or:
     expenses:health        50
 ```
 
+```cli
+$ ledger reg expenses  # shows 1/1
+$ ledger reg checking  # shows 1/8
+```
+
 The date in square brackets in a posting comment is called a "posting date", meaning "specific to this account posting line item". It gives this account's posting a different date from the overall transaction.
 
 Downsides:
@@ -62,6 +67,10 @@ Downsides:
 2022-01-01=2022-01-08
     assets:checking       -50
     expenses:health        50
+```
+```cli
+$ ledger reg expenses              # shows 1/1
+$ ledger reg checking --effective  # shows 1/8
 ```
 The first date, left of the equals sign, is the primary transaction date. The second date, right of the equals sign, is called effective or auxiliary date by Ledger, or secondary date by hledger. Reports will use the primary date by default, or the other date when using the `--effective`/`--aux-date` flag (with hledger the preferred flag is `--date2`). The interpretation of these flags and dates is up to you.
 
