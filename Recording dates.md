@@ -18,8 +18,7 @@ You should decide which dates matter to you and how accurate you need to be.  Do
 
 ## How to record multiple dates ?
 Say you had a medical expense on Jan 1st, and it clears on Jan 8th. 
-Here are three common ways to handle it 
-(followed by a [summary](#so-how-to-record-multiple-dates-)).
+Here are several common ways to record it, followed by a [summary](#summary):
 
 ### 1. Pending account
 ```journal
@@ -56,7 +55,7 @@ $ ledger reg expenses  # shows 1/1
 $ ledger reg checking  # shows 1/8
 ```
 
-The date in square brackets in a posting comment is called a "posting date", meaning "specific to this account posting line item". It gives this account's posting a different date from the overall transaction.
+The date in square brackets in a posting comment is called a "posting date", meaning "specific to this account line item". It gives this account's posting a different date from the overall transaction.
 
 Downsides:
 - Between 2022-01-01 and 2022-01-08 above, money is "in limbo" and the accounting equation will not be balanced.
@@ -72,7 +71,11 @@ Downsides:
 $ ledger reg expenses              # shows 1/1
 $ ledger reg checking --effective  # shows 1/8
 ```
-The first date, left of the equals sign, is the primary transaction date. The second date, right of the equals sign, is called effective or auxiliary date by Ledger, or secondary date by hledger. Reports will use the primary date by default, or the other date when using the `--effective`/`--aux-date` flag (with hledger the preferred flag is `--date2`). The interpretation of these flags and dates is up to you.
+The first date, left of the equals sign, is the primary transaction date. 
+The second date, right of the equals sign, is called effective or auxiliary date by Ledger, or secondary date by hledger. 
+Ledger uses the primary date by default, and the other date if run with the `--effective` / `--aux-date` flag.
+With hledger the preferred flag name is `--date2`. 
+The interpretation of these flags and dates is up to you.
 
 Downsides:
 - The interpretation of these flags and dates is up to you. Others will interpret them differently.
@@ -80,11 +83,31 @@ Downsides:
 - This feature may or may not combine as you want with all other features (auto postings..).
 - This is not part of traditional double entry bookkeeping.
 
-## So... how to record multiple dates ?
+### 4. A note
+Just a note, for your own information, in the description:
+```journal
+2022-01-01 doctor, cleared on the 8th
+    assets:checking       -50
+    expenses:health        50
+```
+or as an ordinary comment:
+```journal
+2022-01-01
+    assets:checking       -50  ; cleared on the 8th
+    expenses:health        50
+```
+or a custom tag:
+```journal
+2022-01-01
+    assets:checking       -50  ; cleared-date:2022-01-08
+    expenses:health        50
+```
+
+### Summary
 - For important transactions that will take a long time to clear/get paid off, track the amount with a *pending account* (an "accounts payable" liability, or "accounts receivable" asset).
 - For transactions that clear relatively quickly, add a *posting date* on the account that clears later.
 - For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's).
-- If you like the effective/secondary date feature, that's another option.
+- If you like the effective/secondary date feature, that's also available in h/ledger.
 
 ## What if a transaction's dates fall in different files ?
 If you split your journal file by year, you might make a purchase at year end that clears in the next year. 
