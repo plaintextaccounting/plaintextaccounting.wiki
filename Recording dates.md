@@ -72,10 +72,9 @@ $ ledger reg expenses              # shows 1/1
 $ ledger reg checking --effective  # shows 1/8
 ```
 The first date, left of the equals sign, is the primary transaction date. 
-The second date, right of the equals sign, is called effective or auxiliary date by Ledger, or secondary date by hledger. 
-Ledger uses the primary date by default, and the other date if run with the `--effective` / `--aux-date` flag.
-With hledger the preferred flag name is `--date2`. 
-The interpretation of these flags and dates is up to you.
+The second date, right of the equals sign, is called effective date or auxiliary date by Ledger (secondary date by hledger). 
+Ledger uses the primary date by default, and the other date if run with the `--effective` / `--aux-date` flag
+(`--date2` is the preferred flag name in hledger).
 
 Downsides:
 - The interpretation of these flags and dates is up to you. Others will interpret them differently.
