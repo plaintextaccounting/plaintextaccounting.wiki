@@ -17,7 +17,9 @@ Recording both dates (in one of several ways) gives the complete picture, but is
 You should decide which dates matter to you and how accurate you need to be.  Does a day or two disagreement between your journal and bank dates matter ? If it does, then you may want to put in the extra bookkeeping effort to record both. Here's a lazy strategy: don't bother making dates match perfectly, until you're having trouble reconciling; then make them more precise to help find the error.
 
 ## How to record multiple dates ?
-Say you had a medical expense on Jan 1st, and it clears on Jan 8th. Here are three common ways to handle it. Or see the summary at the end.
+Say you had a medical expense on Jan 1st, and it clears on Jan 8th. 
+Here are three common ways to handle it 
+(followed by a [summary](#so-how-to-record-multiple-dates-)).
 
 ### 1. Pending account
 ```journal
@@ -69,7 +71,7 @@ Downsides:
 - This feature may or may not combine as you want with all other features (auto postings..).
 - This is not part of traditional double entry bookkeeping.
 
-### TLDR
+## So... how to record multiple dates ?
 - For important transactions that will take a long time to clear/get paid off, track the amount with a *pending account* (an "accounts payable" liability, or "accounts receivable" asset).
 - For transactions that clear relatively quickly, add a *posting date* on the account that clears later.
 - For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's).
