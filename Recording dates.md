@@ -31,12 +31,18 @@ Here are several common ways to record it, followed by a [summary](#summary):
     liabilities:doctor     50 = 0
 ```
 
-The amount due to, but not yet received by, the doctor is tracked as a liability (AKA accounts payable, a debt). If money was flowing in the other direction, it would be an asset (accounts receivable). The liability is marked paid on the transaction clearing date. You can optionally use balance assertions (`= -50` and `= 0` above) to document and assert the debt's starting balance and when it is fully paid off.
+The amount due to, but not yet received by, the doctor is tracked as a liability (a debt not yet settled). 
+If money was flowing in the other direction, it would be tracked as an asset (an expected payment not yet received). 
+The liability is marked paid on the transaction clearing date. 
+You can optionally use balance assertions (`= -50` and `= 0` above) to document and assert the debt's starting balance and when it is fully paid off.
+(These are just example entries, if `equity:transfers` makes more sense to you, use that.)
 
 Downsides:
 - For common/reliable/relatively quick transactions, recording and reporting these payable/receivable accounts may not be worth the hassle.
 
 ### 2. Posting date
+Available in Ledger/hledger.
+
 Ledger:
 ```journal
 2022-01-01
@@ -62,6 +68,8 @@ Downsides:
 - This is not part of traditional double entry bookkeeping.
 
 ### 3. Effective/auxiliary/secondary date
+Available in Ledger/hledger.
+
 ```journal
 2022-01-01=2022-01-08
     assets:checking       -50
