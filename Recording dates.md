@@ -18,30 +18,89 @@ You should decide which dates matter to you and how accurate you need to be.  Do
 
 ## How to record multiple dates ?
 Say you had a medical expense on Jan 1st, and it clears on Jan 8th. 
-Here are several common ways to record it, followed by a [summary](#summary):
+Here are several common ways to record the extra date, 
+with a [summary](#summary) at the end.
 
-### 1. Pending account
+### 1. A note
+
+Just add a note for your own information. Works with all tools one way or another. 
+Eg in the description:
+```journal
+2022-01-01 doctor, cleared on the 8th
+    assets:checking       -50
+    expenses:health        50
+```
+or as a posting comment:
 ```journal
 2022-01-01
-    liabilities:doctor    -50 = -50
+    assets:checking       -50  ; cleared on the 8th
+    expenses:health        50
+```
+or a custom tag:
+```journal
+; hledger
+2022-01-01
+    assets:checking       -50  ; cleared-date:2022-01-08
+    expenses:health        50
+```
+```beancount
+; beancount
+2022-01-01 open Assets:Bank:Checking
+2022-01-01 open Expenses:Health
+
+2022-01-01 * "doctor"
+  Assets:Bank:Checking                     -50 USD
+    cleared-date: 2022-01-08
+  Expenses:Health                           50 USD
+```
+
+Downsides:
+- Not fully reportable/queryable. You can probably display it in certain reports,
+  and maybe do limited queries on it, 
+  but you can't use it to report accurate daily account balances.
+
+### 2. A pending account
+The amount due to, but not yet received by, the doctor is tracked as a liability (a debt not yet settled). 
+The pending balance is marked paid on the transaction clearing date. 
+If money was flowing in the other direction, it could be tracked as an asset (an expected payment not yet received).
+These are just examples, use a different account name like `equity:transfers` if it makes more sense to you.
+
+```journal
+; h/ledger
+
+2022-01-01
+    liabilities:doctor    -50 = -50  ; optional: balance assertions
     expenses:health        50
 
 2022-01-08
     assets:checking       -50
-    liabilities:doctor     50 = 0
+    liabilities:doctor     50 = 0    ;
 ```
 
-The amount due to, but not yet received by, the doctor is tracked as a liability (a debt not yet settled). 
-If money was flowing in the other direction, it would be tracked as an asset (an expected payment not yet received). 
-The liability is marked paid on the transaction clearing date. 
-You can optionally use balance assertions (`= -50` and `= 0` above) to document and assert the debt's starting balance and when it is fully paid off.
-(These are just example entries, if `equity:transfers` makes more sense to you, use that.)
+```beancount
+; beancount
 
+2022-01-01 open Assets:Checking
+2022-01-01 open Liabilities:Doctor
+2022-01-01 open Expenses:Health
+
+2022-01-01 * "doctor" "payment made"
+    Liabilities:Doctor    -50 USD
+    Expenses:Health        50 USD
+
+2022-01-08 * "doctor" "payment cleared"
+    Assets:Checking       -50 USD
+    Liabilities:Doctor     50 USD
+
+```
 Downsides:
-- For common/reliable/relatively quick transactions, recording and reporting these payable/receivable accounts may not be worth the hassle.
+- For routine transactions with small clearance delays, 
+  recording and reporting these pending accounts is usually not worth the effort.
 
-### 2. Posting date
-Available in Ledger/hledger.
+### 3. A posting date
+In Ledger/hledger,
+you can give an account's posting a different date from the overall transaction,
+by writing a date in square brackets in a posting comment.
 
 Ledger:
 ```journal
@@ -61,14 +120,18 @@ $ ledger reg expenses  # shows 1/1
 $ ledger reg checking  # shows 1/8
 ```
 
-The date in square brackets in a posting comment is called a "posting date", meaning "specific to this account line item". It gives this account's posting a different date from the overall transaction.
-
 Downsides:
 - Between 2022-01-01 and 2022-01-08 above, money is "in limbo" and the accounting equation will not be balanced.
 - This is not part of traditional double entry bookkeeping.
 
-### 3. Effective/auxiliary/secondary date
-Available in Ledger/hledger.
+### 4. An effective/secondary date
+In Ledger/hledger, you can write two transaction dates.
+The first date, left of the equals sign, is the primary transaction date. 
+The second date, right of the equals sign, is called effective date or auxiliary date by Ledger (secondary date by hledger). 
+Ledger uses the primary date by default, and the other date if run with the `--effective` / `--aux-date` flag
+(`--date2` is the preferred flag name in hledger).
+
+
 
 ```journal
 2022-01-01=2022-01-08
@@ -79,42 +142,17 @@ Available in Ledger/hledger.
 $ ledger reg expenses              # shows 1/1
 $ ledger reg checking --effective  # shows 1/8
 ```
-The first date, left of the equals sign, is the primary transaction date. 
-The second date, right of the equals sign, is called effective date or auxiliary date by Ledger (secondary date by hledger). 
-Ledger uses the primary date by default, and the other date if run with the `--effective` / `--aux-date` flag
-(`--date2` is the preferred flag name in hledger).
-
 Downsides:
 - The interpretation of these flags and dates is up to you. Others will interpret them differently.
 - They split reports into two modes; you must remember to use the right flag.
 - This feature may or may not combine as you want with all other features (auto postings..).
 - This is not part of traditional double entry bookkeeping.
 
-### 4. A note
-Just a note, for your own information, in the description:
-```journal
-2022-01-01 doctor, cleared on the 8th
-    assets:checking       -50
-    expenses:health        50
-```
-or as an ordinary comment:
-```journal
-2022-01-01
-    assets:checking       -50  ; cleared on the 8th
-    expenses:health        50
-```
-or a custom tag:
-```journal
-2022-01-01
-    assets:checking       -50  ; cleared-date:2022-01-08
-    expenses:health        50
-```
-
 ### Summary
 - For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's). Optionally add a note for your information.
-- For important transactions that will take a long time to clear/get paid off, track the amount with a [pending account](#1-pending-account)) (an "accounts payable" liability, or "accounts receivable" asset).
-- For transactions that clear relatively quickly, h/ledger users can add a [posting date](#2-posting-date) on the account that clears later, making register reports more accurate.
-- If you like the effective/secondary date feature, that's available in h/ledger also.
+- For important transactions that will take a long time to clear/get paid off, track the amount with a pending account (a special liability, asset, or equity account that tracks the pending balance).
+- h/ledger users: When a pending account is too much hassle, you can add a [posting date](#2-posting-date) on the account that clears later.
+- h/ledger users: If you like the effective/secondary date feature, that's also available.
 
 ## What if a transaction's dates fall in different files ?
 If you split your journal file by year, you might make a purchase at year end that clears in the next year. 
