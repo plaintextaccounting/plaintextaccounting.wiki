@@ -181,7 +181,7 @@ Use a pending account in this situation.
 
 ## Summary
 
-- For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's). Optionally add a note for your information.
+- For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's). Optionally note the other date in description or comment for your own information.
 - For important transactions that will take a long time to clear/get paid off (and, transactions that straddle two files), track the amount with a pending account (a special liability, asset, or equity account that tracks the pending balance).
 - h/ledger users: When a pending account is too much hassle, you can add a [posting date](#2-posting-date) on the account that clears later.
 - h/ledger users: If you like the effective/secondary date feature, that's also available. You can put your date on the left (makes remembering what happened easiest) or the bank's date on the left (makes reconciling with bank easiest).
