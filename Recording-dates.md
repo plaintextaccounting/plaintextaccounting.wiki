@@ -21,7 +21,7 @@ Say you had a medical expense on Jan 1st, and it clears on Jan 8th.
 Here are several common ways to record the extra date, 
 with a [summary](#summary) at the end.
 
-### 1. A note
+### 1. Transaction date and note
 
 Just add a note for your own information. Works with all tools one way or another. 
 Eg in the description:
@@ -59,7 +59,8 @@ Downsides:
   and maybe do limited queries on it, 
   but you can't use it to report accurate daily account balances.
 
-### 2. A pending account
+### 2. Pending account and two transactions
+
 The amount due to, but not yet received by, the doctor is tracked as a liability (a debt not yet settled). 
 The pending balance is marked paid on the transaction clearing date. 
 If money was flowing in the other direction, it could be tracked as an asset (an expected payment not yet received).
@@ -97,7 +98,8 @@ Downsides:
 - For routine transactions with small clearance delays, 
   recording and reporting these pending accounts is usually not worth the effort.
 
-### 3. A posting date
+### 3. Transaction date and posting date
+
 In Ledger/hledger,
 you can give an account's posting a different date from the overall transaction,
 by writing a date in square brackets in a posting comment.
@@ -124,15 +126,13 @@ Downsides:
 - Between 2022-01-01 and 2022-01-08 above, money is "in limbo" and the accounting equation will not be balanced.
 - This is not part of traditional double entry bookkeeping.
 
-### 4. An effective/secondary date
+### 4. Two transaction dates
+
 In Ledger/hledger, you can write two transaction dates separated by `=`.
 The date on the left is the primary transaction date. 
 The date on the right is called "effective date" (or "auxiliary date") by Ledger (and "secondary date" by hledger). 
 Ledger uses the primary date by default, or the other date if run with the `--effective` (or `--aux-date`) flag
 (`--date2` is the preferred flag in hledger).
-
-
-
 
 ```journal
 2022-01-01=2022-01-08
