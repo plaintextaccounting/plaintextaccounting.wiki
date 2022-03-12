@@ -83,7 +83,7 @@ $ ledger reg checking  # shows 1/8
 ```
 
 Downsides:
-- Between 2022-01-01 and 2022-01-08 above, money is "in limbo" and the accounting equation will not be balanced.
+- Between 2022-01-01 and 2022-01-08 above, money is "in limbo" and the accounting equation (A+L=E) will not be balanced.
 - This is not part of traditional double entry bookkeeping.
 
 ### 3. Pending account and two transactions
