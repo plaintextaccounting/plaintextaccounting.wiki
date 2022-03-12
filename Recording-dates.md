@@ -58,7 +58,35 @@ Downsides:
   and maybe do limited queries on it, 
   but you can't use it to report accurate daily account balances.
 
-### 2. Pending account and two transactions
+### 2. Transaction date and posting date
+
+With Ledger/hledger,
+you can give an account's posting a different date from the overall transaction,
+by writing it in the posting comment as follows:
+
+Ledger:
+```journal
+2022-01-01
+    assets:checking       -50  ; [2022-01-08]
+    expenses:health        50
+```
+hledger: either the above or:
+```hledger
+2022-01-01
+    assets:checking       -50  ; date:2022-01-08
+    expenses:health        50
+```
+
+```cli
+$ ledger reg expenses  # shows 1/1
+$ ledger reg checking  # shows 1/8
+```
+
+Downsides:
+- Between 2022-01-01 and 2022-01-08 above, money is "in limbo" and the accounting equation will not be balanced.
+- This is not part of traditional double entry bookkeeping.
+
+### 3. Pending account and two transactions
 
 The amount due to, but not yet received by, the doctor is tracked as a liability (a debt not yet settled). 
 The pending balance is marked paid on the transaction clearing date. 
@@ -96,34 +124,6 @@ These are just examples, use a different account name like `equity:transfers` if
 Downsides:
 - For routine transactions with small clearance delays, 
   recording and reporting these pending accounts is usually not worth the effort.
-
-### 3. Transaction date and posting date
-
-With Ledger/hledger,
-you can give an account's posting a different date from the overall transaction,
-by writing it in the posting comment as follows:
-
-Ledger:
-```journal
-2022-01-01
-    assets:checking       -50  ; [2022-01-08]
-    expenses:health        50
-```
-hledger: either the above or:
-```hledger
-2022-01-01
-    assets:checking       -50  ; date:2022-01-08
-    expenses:health        50
-```
-
-```cli
-$ ledger reg expenses  # shows 1/1
-$ ledger reg checking  # shows 1/8
-```
-
-Downsides:
-- Between 2022-01-01 and 2022-01-08 above, money is "in limbo" and the accounting equation will not be balanced.
-- This is not part of traditional double entry bookkeeping.
 
 ### 4. Two transaction dates
 
