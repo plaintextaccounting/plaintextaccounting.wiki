@@ -145,6 +145,7 @@ $ ledger reg checking --effective  # shows 1/8
 Downsides:
 - The interpretation of these flags and dates is up to you. Others will interpret them differently.
 - They split reports into two modes; you must remember to use the right flag.
+- Can't handle more than two dates.
 - This feature may or may not combine as you want with all other features (auto postings..).
 - This is not part of traditional double entry bookkeeping.
 
