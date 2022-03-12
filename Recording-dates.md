@@ -125,11 +125,12 @@ Downsides:
 - This is not part of traditional double entry bookkeeping.
 
 ### 4. An effective/secondary date
-In Ledger/hledger, you can write two transaction dates.
-The first date, left of the equals sign, is the primary transaction date. 
-The second date, right of the equals sign, is called effective date or auxiliary date by Ledger (secondary date by hledger). 
-Ledger uses the primary date by default, and the other date if run with the `--effective` / `--aux-date` flag
-(`--date2` is the preferred flag name in hledger).
+In Ledger/hledger, you can write two transaction dates separated by `=`.
+The date on the left is the primary transaction date. 
+The date on the right is called "effective date" (or "auxiliary date") by Ledger (and "secondary date" by hledger). 
+Ledger uses the primary date by default, or the other date if run with the `--effective` (or `--aux-date`) flag
+(`--date2` is the preferred flag in hledger).
+
 
 
 
@@ -148,11 +149,6 @@ Downsides:
 - This feature may or may not combine as you want with all other features (auto postings..).
 - This is not part of traditional double entry bookkeeping.
 
-### Summary
-- For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's). Optionally add a note for your information.
-- For important transactions that will take a long time to clear/get paid off, track the amount with a pending account (a special liability, asset, or equity account that tracks the pending balance).
-- h/ledger users: When a pending account is too much hassle, you can add a [posting date](#2-posting-date) on the account that clears later.
-- h/ledger users: If you like the effective/secondary date feature, that's also available.
 
 ## What if a transaction's dates fall in different files ?
 If you split your journal file by year, you might make a purchase at year end that clears in the next year. 
@@ -183,6 +179,14 @@ Use a pending account in this situation.
     assets:checking       -50
     liabilities:doctor     50 = 0
 ```
+
+## Summary
+
+- For routine transactions where the clearance delay doesn't matter, just pick the most useful date as the transaction date (yours or the bank's). Optionally add a note for your information.
+- For important transactions that will take a long time to clear/get paid off (and, transactions that straddle two files), track the amount with a pending account (a special liability, asset, or equity account that tracks the pending balance).
+- h/ledger users: When a pending account is too much hassle, you can add a [posting date](#2-posting-date) on the account that clears later.
+- h/ledger users: If you like the effective/secondary date feature, that's also available. Putting "your date" on the left makes remembering what happened easier; putting "bank's date" on the left makes reconciling with bank easier.
+
 
 ## See also
 - https://www.ledger-cli.org/3.0/doc/ledger3.html#Effective-Dates
