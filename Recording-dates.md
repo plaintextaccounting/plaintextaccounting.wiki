@@ -181,10 +181,13 @@ Use a pending account in this situation.
 
 ## Summary
 
-- For routine transactions where the clearance delay doesn't matter: just pick the date you find most useful (your date or bank's date) as the transaction date. If it matters a little, you can note the other date in the description or a comment.
-- For important transactions that will take a long time to settle, or transactions that straddle two files: track them as transfers to and from a pending account (a special liability, asset, or equity account that tracks the pending balance).
-- h/ledger users: If a pending account is too much hassle, you can record the posting date on the account posting that clears later.
-- h/ledger users: If you like the effective/secondary date feature, you can use that, putting your date on the left (makes remembering what happened easiest) or the bank's date on the left (makes reconciling with bank easiest).
+1. For routine transactions where the clearance delay and accurate daily balances don't matter, record the date you find most useful (yours or the bank's) as the transaction date. If the delay matters a little, you can note the other date in the description or a comment.
+
+2. For accurate daily balances in both accounts, h/ledger users can record the later date with a special comment on the account posting that clears later (eg `; [DATE]`).
+
+3. For important transactions that will take some time to settle, or transactions that straddle two files, record two transactions, transferring to and from a pending account (a temporary liability, asset, or equity).
+
+4. h/ledger users who like the effective/secondary date feature can record two transaction dates. (Either `YOURDATE=BANKDATE`, making remembering what happened easiest, or `BANKDATE=YOURDATE`, making reconciling with the bank easiest.)
 
 ## See also
 
