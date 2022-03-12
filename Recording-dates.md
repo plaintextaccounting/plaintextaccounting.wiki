@@ -99,9 +99,9 @@ Downsides:
 
 ### 3. Transaction date and posting date
 
-In Ledger/hledger,
+With Ledger/hledger,
 you can give an account's posting a different date from the overall transaction,
-by writing a date in square brackets in a posting comment.
+by writing it in the posting comment as follows:
 
 Ledger:
 ```journal
