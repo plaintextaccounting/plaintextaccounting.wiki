@@ -128,8 +128,8 @@ Downsides:
 
 ### 4. Two transaction dates
 
-In Ledger/hledger, you can write two transaction dates separated by `=`.
-The date on the left is the primary transaction date. 
+In Ledger/hledger, you can write two dates separated by `=`.
+The date on the left is the primary date. 
 The date on the right is called "effective date" (or "auxiliary date") by Ledger (and "secondary date" by hledger). 
 Ledger uses the primary date by default, or the other date if run with the `--effective` (or `--aux-date`) flag
 (`--date2` is the preferred flag in hledger).
