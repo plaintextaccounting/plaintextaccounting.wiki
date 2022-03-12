@@ -18,8 +18,7 @@ You should decide which dates matter to you and how accurate you need to be.  Do
 
 ## How to record multiple dates ?
 Say you had a medical expense on Jan 1st, and it clears on Jan 8th. 
-Here are several common ways to record the extra date, 
-with a [summary](#summary) at the end.
+There are a number of ways to record the extra date:
 
 ### 1. Transaction date and note
 
