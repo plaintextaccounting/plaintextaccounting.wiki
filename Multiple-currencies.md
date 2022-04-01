@@ -1,7 +1,7 @@
 
 ## Paypal conversions, reimbursements
 
-A complicated real-world example, involving
+A complicated real-world example (not necessarily a recommendation), involving
 
 - a business expense in a foreign currency, made with paypal
 - paypal's bank transfer and currency conversion transactions
