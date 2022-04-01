@@ -10,7 +10,7 @@ A complicated real-world example, involving
 
 ### Detailed
 
-Here's the fully detailed version:
+Here's the fully detailed version I went with:
 
 ```journal
 2022-03-16 * mail-tester.com (WOOBEO) | for client
