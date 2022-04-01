@@ -6,6 +6,7 @@ here were several ways of recording a situation involving
 - a business expense in a foreign currency, made with paypal
 - paypal's bank transfer and currency conversion transactions
 - reimbursement due from a client
+- both business and personal accounts tracked in the same journal
 - reimbursement due from business to personal, for business use of personal funds
 
 ### Short version
