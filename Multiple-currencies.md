@@ -7,7 +7,7 @@ here were several ways of recording a situation involving
 - paypal's bank transfer and currency conversion transactions
 - reimbursement due from a client
 - business and personal accounts tracked in the same journal
-- reimbursement due from business to personal, for business use of personal funds
+- reimbursement due from business to personal
 
 ### Short version
 
