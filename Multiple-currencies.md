@@ -1,7 +1,7 @@
 ## Paypal conversions, reimbursements
 
-A complicated real-life example: 
-here were several ways of recording a situation involving
+A complicated real-life example (try to avoid this). 
+Here were several ways of recording a situation involving
 
 - a business expense in a foreign currency, made with paypal
 - paypal's bank transfer and currency conversion transactions
