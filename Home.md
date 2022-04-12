@@ -7,7 +7,8 @@ complementing [plaintextaccounting.org](https://plaintextaccounting.org).
 Trying to figure out the right bookkeeping entries for a situation ? 
 Check here for a page matching your need, or ask for it in the 
 [#plaintextaccounting chat](https://plaintextaccounting.org/#newsdiscussion)
-and we'll add it. (Or go right ahead and add it/improve it yourself - see [[About this wiki]].)
+and we'll add it. 
+(Or, please go ahead and add it it yourself - see [[About this wiki]].)
 
 Not using plain text accounting software ? You might still find it useful to see double-entry bookkeeping transactions in the [PTA notation](https://plaintextaccounting.org/quickref).
 
