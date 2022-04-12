@@ -1,6 +1,6 @@
 This wiki complements the [plaintextaccounting.org](https://plaintextaccounting.org) static site. 
 (See 2022-02 announcement on [ledger](https://groups.google.com/g/ledger-cli/c/-ylWBNTUC9Q), [beancount](https://groups.google.com/g/beancount/c/_xtg1XVbbCk), [hledger](https://groups.google.com/g/hledger/c/bLxVpYEklk4) mail lists.) 
-Maintenance is coordinated by Simon Michael. All help is welcome! You can:
+Maintenance is led by Simon Michael. All help is welcome! You can:
 - drop in to the [#plaintextaccounting chat room](https://plaintextaccounting.org/#newsdiscussion) on Matrix.org or Libera.chat and make suggestions or ask for help
 - or log in with a Github account, then use the Edit / New Page buttons at top right
 - or clone the wiki, make local edits, and send a PR or push.
