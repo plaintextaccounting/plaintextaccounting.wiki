@@ -7,7 +7,7 @@ Maintenance is led by Simon Michael. All help is welcome! You can:
 
 ## Goals
 
-Current goals (2022):
+Some current wishes (2022):
 - a page for each common transaction or situation
 - showing example journal entries, variations and alternative techniques
 - ready to use with one or more of the [PTA tools](https://plaintextaccounting.org/#plain-text-accounting-apps). Showing multiple tool-specific versions is welcome but not required. Translation/porting tips are also welcome.
