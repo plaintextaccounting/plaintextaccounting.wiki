@@ -4,7 +4,7 @@ This wiki is a growing repository of plain text accounting journal entries and s
 [PTA tools](https://plaintextaccounting.org/#plain-text-accounting-apps),
 complementing [plaintextaccounting.org](https://plaintextaccounting.org).
 Trying to figure out the right bookkeeping entries for a situation ? 
-Check here for a page matching your need, or ask for it in the 
+Check below for a page matching your need, or ask for it in the 
 [#plaintextaccounting chat](https://plaintextaccounting.org/#newsdiscussion)
 and we'll add it. 
 
