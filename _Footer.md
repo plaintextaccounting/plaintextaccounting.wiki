@@ -4,4 +4,4 @@ shortcut: <tt>wiki.plaintextaccounting.org/PAGE</tt> |
 chat: [#plaintextaccounting](https://plaintextaccounting.org/#newsdiscussion) |
 main site: <a href="https://plaintextaccounting.org">plaintextaccounting.org</a>
 <br>
-contribute: log in to github and click Edit / New Page, or make suggestions in chat
+contribute: log in to github and click Edit / New Page, or join chat and suggest improvements
