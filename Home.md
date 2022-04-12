@@ -18,6 +18,7 @@ Here's a rough list of topics covered and needed:
 - [[Budgeting]]
 - [[Depreciation]]
 - [[Forecasting]]
+- [[Importing data]]
 - [[Inventory]]
 - [[Investing and trading]]
   - [[Restricted Stock Units]]
