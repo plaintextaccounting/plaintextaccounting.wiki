@@ -3,7 +3,7 @@ It was announced in 2022-02 on the [ledger](https://groups.google.com/g/ledger-c
 Maintenance is led by Simon Michael; all help is welcome! You can:
 - drop in to the [#plaintextaccounting chat room](https://plaintextaccounting.org/#newsdiscussion) on Matrix.org or Libera.chat and suggest changes
 - or log in with a Github account, then use the Edit / New Page buttons at top right
-- or `git clone https://github.com/plaintextaccounting/plaintextaccounting.wiki.git`, make local edits, and send a PR or push.
+- or `git clone https://github.com/plaintextaccounting/plaintextaccounting.wiki.git`, make changes, and send a PR or push.
 
 ## Goals
 
