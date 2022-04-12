@@ -6,4 +6,4 @@ main site: <a href="https://plaintextaccounting.org">plaintextaccounting.org</a>
 <br>
 contribute: join chat and suggest improvements,
 or log in to github and click Edit / New Page,
-or clone/edit/send a PR/push
+or clone and send a PR/push
