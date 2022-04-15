@@ -107,3 +107,4 @@ $ hledger -f a.tsv bal -D
 - https://hledger.org/hledger.html#timedot-format
 - https://plaintextaccounting.org/#time-logging
 - https://plaintextaccounting.org/#time-tracking
+- https://hledger.org/time-planning.html
