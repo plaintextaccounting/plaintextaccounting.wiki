@@ -1,4 +1,4 @@
-<img src="pta-avatar.jpg" width=200 align="right">
+<!-- <img src="pta-avatar.jpg" width=200 align="right"> -->
 
 This wiki is a growing repository of plain text accounting journal entries and small examples for all 
 [PTA tools](https://plaintextaccounting.org/#plain-text-accounting-apps),
