@@ -219,7 +219,7 @@ or to pioneer *ledger -> QuickBooks exporting.
 You can use this to track and report the data needed for tax reporting.
 Fill out and submit tax forms with another tool, or by hand.
 
-## Getting started, Practicalities
+## Getting started
 
 ### Where can I see a comparison of hledger, Ledger, beancount, and the rest?
 
