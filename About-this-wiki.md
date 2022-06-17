@@ -39,30 +39,28 @@ Obsidian's `[[Wiki Links]]` are compatible enough with Github's to be useful. No
 
 ## Content
 
-A current goal for this wiki is to collect concise useful example journal entries for all common accounting situations.
+One goal for this wiki is to collect concise useful example journal entries for all common accounting situations.
 These are organized into topic pages which get linked on [[Home]].
-On these pages, try to prioritise showing example journal entries,
-with links to longer / related content at the end ("See also"). 
 
 Try to make examples reasonably reproducible.
 
-In example data blocks, it can be useful to 
+In literal blocks, consider writing a file type after the opening triple backticks. 
+Although PTA file types are not yet well supported by Github, they might be in future,
+and it can also help with automation. 
+Some suggested types:
 
-- note the file type (data format) after the opening triple backticks. 
-  This helps activate appropriate highlighting on Github (now or in future)
-  and can be helpful for automation.
-  Some useful types: 
-  - `journal` - generic journal file (likely compatible with ledger, hledger, ...)
-  - `ledger` - ledger-specific journal file (optional)
-  - `hledger` - hledger-specific journal file (optional)
-  - `beancount` - beancount journal file
-  - `timeclock` - timeclock file
-  - `timedot` - timedot file
-  - `csv`, `ssv`, `tsv` - comma, semicolon, or tab-separated values
-  - `rules` - hledger CSV rules file, ...
-  - `abandon`, `tackler`, `nledger`, ... ?
+- `journal` - a generic journal file (likely compatible with ledger, hledger, and compatibles)
+- `ledger` - a ledger-specific journal file (optional)
+- `hledger` - a hledger-specific journal file (optional)
+- `beancount` - a beancount journal file
+- `timeclock` - a timeclock file
+- `timedot` - a timedot file
+- `csv`, `ssv`, `tsv` - comma, semicolon, or tab-separated values
+- `rules` - a hledger CSV rules file, ...
+- `abandon`, `tackler`, `nledger`, ... - files specific to other PTA apps
 
-- note a filename as a comment on the first line, and keep filenames unique within the page. 
-  This gives example commands something to reference,
-  helps users trying out the variations,
-  and helps example testing with the `test` script.
+In example files, consider writing the filename as a comment on the first line, 
+and using each filename only once within a page. 
+This gives example commands something to reference,
+and can help users trying out the variations,
+or automated tests.
