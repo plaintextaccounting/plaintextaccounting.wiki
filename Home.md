@@ -12,6 +12,8 @@ Here's more [[About this wiki]].
 
 Not using plain text accounting software ? You might still find it useful to see double-entry bookkeeping transactions in the [PTA notation](https://plaintextaccounting.org/quickref).
 
+Here's the PTA [[FAQ]].
+
 Here's a rough list of topics covered and needed:
 
 - [[Borrowing and Lending]]
