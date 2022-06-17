@@ -223,7 +223,8 @@ Fill out and submit tax forms with another tool, or by hand.
 
 ### Where can I see a comparison of hledger, Ledger, beancount, and the rest?
 
-Glad you asked! See below, and also [comparisons](#comparisons). hledger's FAQ discusses differences from Ledger, Beancount docs probably do too.
+Glad you asked! See below, and also [comparisons](#app-comparisons). 
+hledger's FAQ discusses differences from Ledger, Beancount docs probably do too.
 
 ### How to organise files ? Should I split the journal into many files ?
 
