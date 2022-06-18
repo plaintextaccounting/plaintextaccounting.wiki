@@ -1,27 +1,18 @@
-## What and why
+## What is...
 
-### What is Accounting, and what can it do for me?
+### What is accounting, and what can it do for me?
 
 [Accounting](https://en.wikipedia.org/wiki/Accounting) is tracking the flow of valuable commodities, such as money or time.
 It clarifies activity, priorities, obligations, opportunities.
 It can [reduce stress](http://podcastle.org/2009/10/09/pc-miniature-38-accounting-for-dragons) and even be enjoyable.
 
-### What is Plain Text Accounting?
-
-In 2003, John Wiegley invented Ledger: 
-a command-line reporting tool and a plain text data format for efficient double-entry-style accounting.
-Ledger's ideas appealed to many software developers and technical folk.
-In 2007 and 2008 it was joined by hledger and Beancount respectively,
-and as of 2019 there are more than a dozen [Ledger-likes](#plain-text-accounting-apps),
-many add-on tools and an active community.
-This site was started in 2016 to help keep track of it all.
-
-### What is double-entry?
+### What is double-entry accounting?
 
 [Double-entry bookkeeping](https://en.wikipedia.org/wiki/Double-entry_bookkeeping_system) 
-is a process for keeping accounting records reliably.
-For every movement of value (a [transaction](https://en.wikipedia.org/wiki/Financial_transaction)), both the source and destination are recorded.
-Simple arithmetic invariants help prevent errors.
+is the standard method for keeping accounting records reliably.
+For every movement of value (a [transaction](https://en.wikipedia.org/wiki/Financial_transaction)), both the source and destination are recorded,
+and simple arithmetic invariants help prevent errors.
+(For example, the sum of increases should equal the sum of decreases.)
 
 Value at any point in time is tracked in various [accounts](https://en.wikipedia.org/wiki/Account_(accountancy)), classified as
 [asset](https://en.wikipedia.org/wiki/Asset) (owned),
@@ -34,6 +25,16 @@ and [expenses](https://en.wikipedia.org/wiki/Expense) (outflows).
 Transactions consist of
 [debits](https://en.wikipedia.org/wiki/Debits_and_credits) (increases to asset or expense accounts, or decreases to liability or equity accounts) or
 [credits](https://en.wikipedia.org/wiki/Debits_and_credits) (decreases to asset or expense accounts, or increases to liability or equity accounts).
+
+### What is Plain Text Accounting?
+
+In 2003, John Wiegley invented Ledger: 
+a command-line reporting tool and a plain text data format for efficient double-entry-style accounting.
+Ledger's ideas appealed to many software developers and technical folk.
+In 2007 and 2008 it was joined by hledger and Beancount respectively,
+and as of 2019 there are more than a dozen [Ledger-likes](#plain-text-accounting-apps),
+many add-on tools and an active community.
+The plaintextaccounting.org site was started in 2016 to help keep track of it all.
 
 ### What are some characteristics of Plain Text Accounting ?
 
@@ -96,50 +97,51 @@ Some key factors:
 
 <!-- why stupid line breaks without nbsp ? why numbers instead of letters ? -->
 
-a.&nbsp;The plain text, human readable, well supported data formats.
+a. The plain text, human readable, well supported data formats.
 
-b.&nbsp;The division of concerns between creating and managing the data
+b. The division of concerns between creating and managing the data
    (your responsibility) and analysing it (the tool's responsibility).
    Ie "immutable data" + "referentially transparent reporting tools".
 
-c.&nbsp;The command-line interface.
+c. The command-line interface.
 
-d.&nbsp;The ecosystem of related tools.
+d. The ecosystem of related tools.
 
 create synergies such as:
 
-1.&nbsp;The data is more future proof. You can access it relatively easily
+1. The data is more future proof. You can access it relatively easily
    with different software, newly-written software, or no software.
 
-2.&nbsp;The command-line based UI, together with the plain text format,
+2. The command-line based UI, together with the plain text format,
    allows easy integration with other software, custom workflows and
    automation.
 
-3.&nbsp;The user's responsibilities and mental model feel simpler, ie: "I
+3. The user's responsibilities and mental model feel simpler, ie: "I
    just need to keep a list of transactions". Complex features and
    tools are not visible until you need them. Common actions can be
    easily scripted for daily use.
 
-4.&nbsp;The data can be managed using the rich ecosystem of tools for
+4. The data can be managed using the rich ecosystem of tools for
    managing text. This is appealing to folks familiar with such tools.
 
-5.&nbsp;Most significantly, the data can be effectively version controlled,
+5. Most significantly, the data can be effectively version controlled,
    providing an audit trail, unlimited "undo", and collaboration.
 
-6.&nbsp;Because the software (mostly) does not touch your data, and because
+6. Because the software (mostly) does not touch your data, and because
    version control would let you know and roll back if it did, you can have
    great confidence in the integrity of your data. 
    If the software misbehaves, your data is not at risk.
    It's safe and relaxing to try out new features or new software on your data.
 
-7.&nbsp;The data/tool separation facilitates decentralised development,
+7. The data/tool separation facilitates decentralised development,
    stimulating an ecosystem of more tools and integrations.
 
-8.&nbsp;The free form DSL-style format provides great expressiveness for
+8. The free form DSL-style format provides great expressiveness for
    modelling and documenting real-world financial activities, without
    UI-imposed limitations.
 
 ### What are the advantages over commercial accounting software, like QuickBooks?
+
 In addition to the advantages above, being Free or Open Source software helps ensure:
 - No lockin - your data remains accessible, and there are no yearly fees.
 - You can fix, enhance and port the software.
@@ -219,40 +221,3 @@ or to pioneer *ledger -> QuickBooks exporting.
 You can use this to track and report the data needed for tax reporting.
 Fill out and submit tax forms with another tool, or by hand.
 
-## Getting started
-
-### Where can I see a comparison of hledger, Ledger, beancount, and the rest?
-
-Glad you asked! See below, and also [comparisons](#app-comparisons). 
-hledger's FAQ discusses differences from Ledger, Beancount docs probably do too.
-
-### How to organise files ? Should I split the journal into many files ?
-
-All in one file (or one file per year) and ordered by date is simplest
-and creates the fewest headaches (balance assertions/assignments,
-scope of directives, where to put entries, finding things..).
-
-If you use emacs: it’s possible to insert org headings (which are
-comments to h/ledger) and then use org-mode or org-minor-mode to
-collapse/expand/navigate sections of your journal.
-
-Also in emacs: in ledger-mode, C-c C-f can give you a filtered view of
-just one account’s transactions. (But be careful, if you edit in the
-wrong place it will lose data.)
-
-https://www.reddit.com/r/plaintextaccounting/comments/d69slp/how_do_you_manage_multiple_accounts_in/
-
-### How big is your ledger/journal file ?
-
-For individual accounting, somewhere between 500-1500 transactions and 100-400 Kb of journal file per year seems typical.
-
-https://www.reddit.com/r/plaintextaccounting/comments/dbjizl/how_big_is_your_ledgerjournal_file/
-
-### How do I do budgeting?
-See [budgeting](#budgeting) below.
-
-<!-- 
-TODO ##### How to get started ?
-
-getting-started.md
--->

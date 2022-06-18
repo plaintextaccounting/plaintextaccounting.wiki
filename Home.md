@@ -1,23 +1,27 @@
 <!-- <img src="pta-avatar.jpg" width=200 align="right"> -->
 
-Start at [plaintextaccounting.org](https://plaintextaccounting.org),
-then find additional resources in this wiki (shortcut: [wiki.plaintextaccounting.org](https://wiki.plaintextaccounting.org)):
+Start at the [plaintextaccounting.org](https://plaintextaccounting.org) home page,
+then find FAQs, examples, and tips in this wiki 
+(shortcut: [wiki.plaintextaccounting.org](https://wiki.plaintextaccounting.org)),
+organised by topic.
+If you don't see what you need, ask for it in the [chat](https://plaintextaccounting.org/#news-discussion) and we'll add it. 
+Or log in to Github, click Edit / New page, and help improve this content.
 
-## Frequently Asked Questions
+## About Plain Text Accounting
 
-- The Plain Text Accounting [[FAQ]]
+- [[Newcomer FAQ]]
 
-## Examples
+## General usage
 
-Examples and tips for various PTA and bookkeeping situations.
-(If you don't find what you need, ask for it in the [chat](https://plaintextaccounting.org/#news-discussion) and we'll add it. 
-Or log in to Github, click Edit / New page, and help improve this content.)
+- [[Getting started]]
+- [[Importing]]
+
+## Accounting situations
 
 - [[Borrowing and Lending]]
 - [[Budgeting]]
 - [[Depreciation]]
 - [[Forecasting]]
-- [[Importing data]]
 - [[Inventory]]
 - [[Investing and trading]]
   - [[Restricted Stock Units]]
