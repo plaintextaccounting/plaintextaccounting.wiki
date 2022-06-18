@@ -14,6 +14,7 @@ Or log in to Github, click Edit / New page, and help improve this content.
 ## General usage
 
 - [[Getting started]]
+- [Syntax Quick Reference for the Ledger-Likes](https://plaintextaccounting.org/quickref/)
 - [[Don't Sink Your First Attempts at Plaintext Accounting]] (h/ledger format tips)
 - [[Importing]]
 
