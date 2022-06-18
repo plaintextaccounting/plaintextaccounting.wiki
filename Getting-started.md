@@ -17,7 +17,7 @@ Circa 2022 I hope it's fair to say, without my bias showing:
 - The other apps are less used, though some may be quite capable.
 - Ledger is the oldest and best known, with many features and long-standing quirks.
 - hledger is a cleaned-up version of Ledger, 
-  the most actively maintained, and the easiest to use.
+  the most actively maintained, and the most user-friendly.
 - Beancount has the most features for investing and trading, 
   and the most support (and need) for customisation, via Python.
 - Ledger and hledger parse files flexibly and forgivingly by default, with strictness as an option.
