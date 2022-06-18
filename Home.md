@@ -14,6 +14,7 @@ Or log in to Github, click Edit / New page, and help improve this content.
 ## General usage
 
 - [[Getting started]]
+- [[Don't Sink Your First Attempts at Plaintext Accounting]] (h/ledger format tips)
 - [[Importing]]
 
 ## Accounting situations
@@ -40,7 +41,6 @@ Or log in to Github, click Edit / New page, and help improve this content.
 
 ## Miscellaneous
 
-- [[Don't Sink Your First Attempts at Plaintext Accounting]] - h/ledger journal format tips
 - More [[About this wiki]]
 
 ## See also
