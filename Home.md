@@ -53,7 +53,8 @@ Or log in to Github, click Edit / New page, and help improve this content.
 
 ## Miscellaneous
 
-- More [[About this wiki]]
+- [[About this wiki]]
+- https://github.com/plaintextaccounting/plaintextaccounting#readme
 
 ## See also
 
