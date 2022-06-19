@@ -11,17 +11,29 @@ Or log in to Github, click Edit / New page, and help improve this content.
 
 - [[Newcomer FAQ]]
 
-## General usage
+## Getting started
 
 - [[Getting started]]
+- [[Choosing accounts]]
+- [[Entering data]]
+
 - [Syntax Quick Reference for the Ledger-Likes](https://plaintextaccounting.org/quickref/)
 - [[Don't Sink Your First Attempts at Plaintext Accounting]] (h/ledger format tips)
-- [[Importing]]
+
+## General usage
+
+- [[Importing data]]
+- [[Reconciling]]
+- [[Reporting]]
+- [[Exporting data]]
+- [[Customising]]
+- [[API access]]
 
 ## Accounting situations
 
 - [[Borrowing and Lending]]
 - [[Budgeting]]
+- [[Cash or accrual]]
 - [[Depreciation]]
 - [[Forecasting]]
 - [[Inventory]]

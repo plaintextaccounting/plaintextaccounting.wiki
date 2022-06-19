@@ -1,0 +1,12 @@
+- [Ledger: The convert command](http://www.ledger-cli.org/3.0/doc/ledger3.html#The-convert-command)
+- [hledger: CSV format](https://hledger.org/csv.html)
+- [hledger: Convert CSV files](https://hledger.org/convert-csv-files.html)
+- [Beancount: Importing External Data in Beancount](https://docs.google.com/document/d/11EwQdujzEo2cxqaF5PgxCEZXWfKKQCYSMfdJowp_1S8)
+- [Beancount: Prices in Beancount](https://docs.google.com/document/d/1thYRAMell_QT1Da1F_laprSs6BlROZjyK_h3V8qHW9c)
+- [Payment matching done right](https://tomszilagyi.github.io/payment-matching/)
+- ["Full-fledged hledger" tutorial](https://github.com/adept/full-fledged-hledger)
+- ["Hledger Flow" tutorial/slideshow](https://github.com/apauley/hledger-flow)
+- [import tools](#data-import)
+- [wiki.plaintextaccounting.org/importing](https://wiki.plaintextaccounting.org/importing)
+- [The Five-Minute Ledger Update](https://reds-rants.netlify.app/personal-finance/the-five-minute-ledger-update/): A series of articles showing how to setup one's import system to update one's ledger with data from their institutions in five minutes or less.
+- [[Looking up current prices by ISIN]]

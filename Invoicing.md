@@ -71,6 +71,8 @@ with additional postings to track and save for tax owed:
 ```
 
 ## See also
+- [invoicing entries](https://gist.github.com/simonmichael/986a65106a9db1f8bd68)
+- [Ledger Practices: Tracking Reimbursable Expenses](https://felixcrux.com/blog/ledger-practices-tracking-reimbursable-expenses)
 - https://en.wikipedia.org/wiki/Basis_of_accounting
 - https://plaintextaccounting.org/#invoicing
 - https://github.com/simonmichael/hledger/tree/master/examples/invoicing

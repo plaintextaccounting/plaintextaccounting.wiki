@@ -102,9 +102,12 @@ $ hledger -f a.tsv bal -D
 
 ## See also
 
-- https://www.ledger-cli.org/3.0/doc/ledger3.html#Time-Keeping
-- https://hledger.org/hledger.html#timeclock-format
-- https://hledger.org/hledger.html#timedot-format
-- https://plaintextaccounting.org/#time-logging
-- https://plaintextaccounting.org/#time-tracking
-- https://hledger.org/time-planning.html
+- [Ledger: Time Keeping](https://www.ledger-cli.org/3.0/doc/ledger3.html#Time-Keeping)
+- [hledger: Timeclock format](https://hledger.org/hledger.html#timeclock-format)
+- [hledger: Timedot format](https://hledger.org/hledger.html#timedot-format)
+- [Timetracking and billing with (h)ledger](https://github.com/anarcat/ledger-timetracking)
+- [hledger: Time planning](https://hledger.org/time-planning.html)
+- [time tracking tools](#time-logging)
+- [reddit: Ledger CLI time tracking and transaction account linking](https://www.reddit.com/r/plaintextaccounting/comments/e2sd0k/ledger_cli_time_tracking_and_transaction_account/)
+- [arbeitszeit.py](https://github.com/haansn08/arbeitszeit.py)
+

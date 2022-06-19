@@ -156,3 +156,9 @@ balance -E
 --------------------
                    0  
 ```
+
+## See also
+
+- [Peter Selinger: Tutorial on multiple currency accounting](http://www.mscs.dal.ca/~selinger/accounting/tutorial.html)
+- [ledger-currencies tutorial](https://github.com/mikekchar/ledger-currencies)
+- [Understanding the valuation function and the market function](https://groups.google.com/d/msg/ledger-cli/dc6F-HvZOyE/5IuoxzMOBwAJ)
