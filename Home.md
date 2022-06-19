@@ -7,7 +7,7 @@ organised by topic.
 If you don't see what you need, ask for it in the [chat](https://plaintextaccounting.org/#news-discussion) and we'll add it. 
 Or log in to Github, click Edit / New page, and help improve this content.
 
-## About Plain Text Accounting
+## What is Plain Text Accounting ?
 
 - [[Newcomer FAQ]]
 
@@ -16,7 +16,6 @@ Or log in to Github, click Edit / New page, and help improve this content.
 - [[Getting started]]
 - [[Choosing accounts]]
 - [[Entering data]]
-
 - [Syntax Quick Reference for the Ledger-Likes](https://plaintextaccounting.org/quickref/)
 - [[Don't Sink Your First Attempts at Plaintext Accounting]] (h/ledger format tips)
 
