@@ -6,7 +6,6 @@
 - [Payment matching done right](https://tomszilagyi.github.io/payment-matching/)
 - ["Full-fledged hledger" tutorial](https://github.com/adept/full-fledged-hledger)
 - ["Hledger Flow" tutorial/slideshow](https://github.com/apauley/hledger-flow)
-- [import tools](#data-import)
-- [wiki.plaintextaccounting.org/importing](https://wiki.plaintextaccounting.org/importing)
+- [import tools](https://plaintextaccounting.org/#data-import)
 - [The Five-Minute Ledger Update](https://reds-rants.netlify.app/personal-finance/the-five-minute-ledger-update/): A series of articles showing how to setup one's import system to update one's ledger with data from their institutions in five minutes or less.
 - [[Looking up current prices by ISIN]]
