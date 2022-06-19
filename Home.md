@@ -54,7 +54,7 @@ Or log in to Github, click Edit / New page, and help improve this content.
 ## Miscellaneous
 
 - [[About this wiki]]
-- https://github.com/plaintextaccounting/plaintextaccounting#readme
+- [plaintextaccounting.org README](https://github.com/plaintextaccounting/plaintextaccounting#readme)
 
 ## See also
 
