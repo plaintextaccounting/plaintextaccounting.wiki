@@ -13,7 +13,7 @@ Or log in to Github, click Edit / New page, and help improve this content.
 
 ## Getting started
 
-- [[Getting started]]
+- [[Getting started FAQ]]
 - [[Choosing accounts]]
 - [[Entering data]]
 - [[Don't Sink Your First Attempts at Plaintext Accounting]] (h/ledger format tips)
