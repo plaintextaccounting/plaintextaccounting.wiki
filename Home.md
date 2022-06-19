@@ -27,6 +27,7 @@ Or log in to Github, click Edit / New page, and help improve this content.
 - [[Exporting data]]
 - [[Customising]]
 - [[API access]]
+- [[Recording dates]]
 
 ## Accounting situations
 
@@ -42,7 +43,6 @@ Or log in to Github, click Edit / New page, and help improve this content.
 - [[Mortgages]]
 - [[Multiple currencies]]
 - [[Non-profit accounting]]
-- [[Recording dates]]
 - [[Shared expenses]]
   - [[Splitting Rent and Utilities]]
   - [[Splitting the bill]]
