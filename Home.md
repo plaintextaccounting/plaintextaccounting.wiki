@@ -1,6 +1,9 @@
 <!-- <img src="pta-avatar.jpg" width=200 align="right"> -->
 
-Start at the [plaintextaccounting.org](https://plaintextaccounting.org) home page,
+Welcome to the Plain Text Accounting wiki 
+(shortcut: [wiki.plaintextaccounting.org](https://wiki.plaintextaccounting.org)).
+
+See also the [plaintextaccounting.org](https://plaintextaccounting.org) home page,
 which lists
 \
   [Tools](https://plaintextaccounting.org/#tools)
@@ -10,8 +13,7 @@ which lists
 | [News & discussion](https://plaintextaccounting.org/#news-discussion)
 
 
-Then find extra FAQs, examples, and tips in the wiki, below
-(shortcut: [wiki.plaintextaccounting.org](https://wiki.plaintextaccounting.org)),
+Here in the wiki are more FAQs, examples, and tips.
 If you don't see what you need, ask for it in the [chat](https://plaintextaccounting.org/#news-discussion) and we'll add it. 
 Or log in to Github, click Edit / New page, and add it yourself.
 
@@ -66,8 +68,6 @@ Or log in to Github, click Edit / New page, and add it yourself.
 
 ## See also
 
-- https://plaintextaccounting.org
-- https://beancount.github.io/docs/command_line_accounting_cookbook.html
-- https://hledger.org/cookbook.html
-- https://github.com/ledger/ledger/wiki
-- https://www.reddit.com/r/plaintextaccounting
+- [Beancount cookbook](https://beancount.github.io/docs/command_line_accounting_cookbook.html)
+- [hledger cookbook](https://hledger.org/cookbook.html)
+- [Ledger wiki](https://github.com/ledger/ledger/wiki)
