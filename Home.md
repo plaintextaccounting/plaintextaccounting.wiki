@@ -1,11 +1,19 @@
 <!-- <img src="pta-avatar.jpg" width=200 align="right"> -->
 
 Start at the [plaintextaccounting.org](https://plaintextaccounting.org) home page,
-then find FAQs, examples, and tips in this wiki 
+which lists
+\
+  [Tools](https://plaintextaccounting.org/#tools)
+| [Docs](https://plaintextaccounting.org/#docs)
+| [Videos](https://plaintextaccounting.org/#videos)
+| [Articles & blog posts](https://plaintextaccounting.org/#articles-blog-posts)
+| [News & discussion](https://plaintextaccounting.org/#news-discussion)
+
+
+Then find extra FAQs, examples, and tips in the wiki, below
 (shortcut: [wiki.plaintextaccounting.org](https://wiki.plaintextaccounting.org)),
-organised by topic.
 If you don't see what you need, ask for it in the [chat](https://plaintextaccounting.org/#news-discussion) and we'll add it. 
-Or log in to Github, click Edit / New page, and help improve this content.
+Or log in to Github, click Edit / New page, and add it yourself.
 
 ## What is Plain Text Accounting ?
 
