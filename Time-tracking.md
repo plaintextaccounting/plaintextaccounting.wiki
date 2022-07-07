@@ -106,6 +106,7 @@ $ hledger -f a.tsv bal -D
 - [hledger: Timeclock format](https://hledger.org/hledger.html#timeclock-format)
 - [hledger: Timedot format](https://hledger.org/hledger.html#timedot-format)
 - [Timetracking and billing with (h)ledger](https://github.com/anarcat/ledger-timetracking)
+- [hledger: Converting time to money](https://hledger.org/time-to-money.html)
 - [hledger: Time planning](https://hledger.org/time-planning.html)
 - [time tracking tools](#time-logging)
 - [reddit: Ledger CLI time tracking and transaction account linking](https://www.reddit.com/r/plaintextaccounting/comments/e2sd0k/ledger_cli_time_tracking_and_transaction_account/)
