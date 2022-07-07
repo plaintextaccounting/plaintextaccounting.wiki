@@ -26,7 +26,7 @@ Or log in to Github, click Edit / New page, and add it yourself.
 - [[Getting started FAQ]]
 - [[Choosing accounts]]
 - [[Entering data]]
-- [[Don't Sink Your First Attempts at Plaintext Accounting]] (h/ledger format tips)
+- [[Don't Sink Your First Attempts at Plaintext Accounting]] h/ledger beginner syntax tips
 - [Syntax Quick Reference for the Ledger-Likes](https://plaintextaccounting.org/quickref/)
 
 ## General usage
