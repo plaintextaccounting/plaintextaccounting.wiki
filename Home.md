@@ -45,6 +45,7 @@ Or log in to Github, click Edit / New page, and add it yourself.
 - [[Budgeting]]
 - [[Cash or accrual]]
 - [[Depreciation]]
+- [[Eco accounting]]
 - [[Forecasting]]
 - [[Inventory]]
 - [[Investing and trading]]
