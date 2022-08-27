@@ -11,6 +11,8 @@ See also:
 
 ## Carbon accounting
 
+Rough estimates are better than nothing. Other estimation procedures welcome!
+
 ### Estimate total carbon footprint
 Carbon footprint correlates roughly with economic activity.
 Estimate yours by your total regular (carbon-emitting) expenses,
