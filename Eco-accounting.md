@@ -1,4 +1,36 @@
 Let's get this moving.
 
+See also:
+- How To Avoid A Climate Disaster by Bill Gates, useful definitions of carbon emissions
+- https://en.wikipedia.org/wiki/Greenhouse_gas_emissions
+- https://en.wikipedia.org/wiki/Carbon_footprint
+- https://en.wikipedia.org/wiki/Carbon_accounting
 - https://en.wikipedia.org/wiki/Environmental_accounting
-- ...
+- https://en.wikipedia.org/wiki/Environmental_economics
+- https://en.wikipedia.org/wiki/Ecological_economics
+
+## Carbon accounting
+
+### Estimate total carbon footprint
+Carbon footprint correlates roughly with economic activity.
+Estimate yours by your total regular (carbon-emitting) expenses,
+minus any clearly carbon-offsetting expenses (such as carbon offsets purchased).
+Optionally convert this by some rate, which can be estimated by comparing with online carbon footprint calculators periodically. The rate will probably be relatively stable over time.
+
+```
+; estimate that one dollar spent generates 2 "C", approximate carbon emission unit
+P 2022-01-01 $ 2 C
+```
+
+then
+
+`hledger bal expenses not:tag:carbon-offset -X C`
+minus
+`hledger bal expenses tag:carbon-offset -X C`
+
+### Estimate carbon footprint from air travel
+When recording flight purchases, also record the flight distance as a tag.
+Optionally modify that number based on the flight's efficiency rating.
+(These can be seen in flight planners such as Google's.)
+
+We need a way to use that tag as the amount (or an amount modifier. `--amount 'amount * tag(carbon)'` ?)
