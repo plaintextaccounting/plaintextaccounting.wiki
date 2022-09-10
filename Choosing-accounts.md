@@ -6,3 +6,8 @@
 - https://www.reddit.com/r/plaintextaccounting/comments/wk6pjo/how_finegrained_are_your_coas
 - https://www.reddit.com/r/plaintextaccounting/comments/ws0b5f/how_to_choose_chart_of_accounts/
 
+# Commercial Packages
+Categories used in some commercial packages.
+
+- [Mint](https://mint.intuit.com/mint-categories)
+- [Quicken](https://www.quicken.com/blog/budget-categories) blog
