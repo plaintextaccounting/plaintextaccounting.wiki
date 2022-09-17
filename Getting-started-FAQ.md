@@ -2,7 +2,7 @@
 
 ### Ledger, hledger, beancount, etc. - which should I choose ?
 
-There are some [comparisons](google.com), including
+There are some [comparisons](https://plaintextaccounting.org#app-comparisons), including
 
 - [Beancount docs > A Comparison of Beancount and Ledger](https://beancount.github.io/docs/a_comparison_of_beancount_and_ledger_hledger.html) and hledger
   (out of date, with inaccuracies)
