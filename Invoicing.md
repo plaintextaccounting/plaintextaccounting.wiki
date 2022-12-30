@@ -7,7 +7,7 @@ Businesses send invoices to clients to request payment. You may want to track, e
 How to record invoices and payments varies depending on whether the business
 uses the Accrual or Cash accounting method.
 
-## With accrual accounting
+## Accrual accounting
 
 Revenue is recorded (and taxed) in the period when the corresponding goods/services
 are provided - not at the time of payment, which usually happens after some delay.
@@ -25,7 +25,7 @@ An easy time to record revenue is when the invoice (request for payment) is sent
     assets:checking             $1000
 ```
 
-## With cash accounting
+## Cash accounting
 
 Revenue is recorded when money is actually received.
 It's not obvious where to record an invoice:
@@ -50,7 +50,7 @@ You can do it as follows, while still keeping the accounting equation balanced:
     assets:checking             $1000
 ```
 
-## With estimated tax
+## Estimated tax
 
 If you're a freelancer in the US, eg, you may be responsible for 
 paying estimated income taxes. Here's the above transaction,
