@@ -24,9 +24,6 @@ An easy time to record revenue is when the invoice (request for payment) is sent
     assets:receivable:ab       $-1000 ;= $0  ; optional: when paid in full, assert that
     assets:checking             $1000
 ```
-<!-- mockup for badges that could be added by a lint tool. Per example might be too much. -->
-![](https://img.shields.io/badge/hledger-1.24.1-brightgreen.svg)
-![](https://img.shields.io/badge/ledger-3.2.1-brightgreen.svg)
 
 ## With cash accounting
 
