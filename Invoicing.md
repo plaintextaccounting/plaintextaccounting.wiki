@@ -13,7 +13,8 @@ Revenue is recorded (and taxed) in the period when the corresponding goods/servi
 are provided - not at the time of payment, which usually happens after some delay.
 The expected payment is tracked as a receivable, which is a type of asset.
 
-An easy time to record revenue is when the invoice (request for payment) is sent:
+A good time to record revenue is when the invoice (request for payment) is sent.
+So:
 
 ```journal
 2020-02-01 * (202001ab) AB Inc. | invoice for work done in january
@@ -27,8 +28,7 @@ An easy time to record revenue is when the invoice (request for payment) is sent
 
 ## Cash accounting
 
-Revenue is recorded when money is actually received.
-It's not obvious where to record an invoice:
+Revenue is recorded when money is actually received:
 
 ```journal
 2020-02-15 * AB Inc. | receive full payment
@@ -36,7 +36,8 @@ It's not obvious where to record an invoice:
     assets:checking             $1000
 ```
 
-You can do it as follows, while still keeping the accounting equation balanced:
+In Cash accounting, invoices are not always tracked.
+If you want to track them, you can use equity to balance the transactions, as follows:
 
 ```journal
 2020-02-01 * (202001ab) AB Inc. | invoice for work done in january
