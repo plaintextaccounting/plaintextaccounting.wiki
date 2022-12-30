@@ -13,7 +13,7 @@ Revenue is recorded (and taxed) in the period when the corresponding goods/servi
 are provided - not at the time of payment, which usually happens after some delay.
 The expected payment is tracked as a receivable, which is a type of asset.
 
-A good time to record revenue is when the invoice (request for payment) is sent.
+A good time to record revenue is when the receivable is created (by sending the invoice).
 So:
 
 ```journal
