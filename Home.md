@@ -38,6 +38,7 @@ Or log in to Github, click Edit / New page, and add it yourself.
 - [[Customising]]
 - [[API access]]
 - [[Recording dates]]
+- [[Starting a new file]]
 
 ## Accounting situations
 
