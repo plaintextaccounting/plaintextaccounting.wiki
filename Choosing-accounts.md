@@ -5,7 +5,7 @@
 - [UN COICOP](https://unstats.un.org/unsd/classifications/unsdclassifications/COICOP_2018_-_pre-edited_white_cover_version_-_2018-12-26.pdf) -> VIII. Broad structure... - expense accounts
 - https://www.reddit.com/r/plaintextaccounting/comments/wk6pjo/how_finegrained_are_your_coas
 - https://www.reddit.com/r/plaintextaccounting/comments/ws0b5f/how_to_choose_chart_of_accounts/
-- https://gist.github.com/the-solipsist/c67e956c95af8f798e5631de896ff514 detailed chart of accounts for personal accounting
+- [very detailed chart of accounts for personal accounting](https://gist.github.com/the-solipsist/c67e956c95af8f798e5631de896ff514)
 
 # Commercial Packages
 Categories used in some commercial packages.
