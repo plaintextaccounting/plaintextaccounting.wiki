@@ -10,9 +10,9 @@ and enables thee to stop them and control thy expenditures for definite and grat
 (Setting per-period goals and tracking performance.)
 
 - [Ledger: Budgeting](http://www.ledger-cli.org/3.0/doc/ledger3.html#Budgeting)
-- [hledger: Budget report](https://hledger.org/hledger.html#budget-report)
+- [hledger manual > Budget report](https://hledger.org/hledger.html#budget-report)
+- [hledger.org > Budgeting and forecasting (2018) > Goal-based budgeting](https://hledger.org/budgeting-and-forecasting.html#goal-based-budgeting)
 - [reddit: simple yearly budget example](https://www.reddit.com/r/plaintextaccounting/comments/e5sl1m/advice_on_projectionsforecasts/)
-- [hledger: Budgeting and forecasting: Periodic budget](https://hledger.org/budgeting-and-forecasting.html#periodic-budget)
 - [budget_report](https://github.com/sulemankm/budget_report) budget reporting with beancount
 - https://www.reddit.com/r/plaintextaccounting/comments/s7s1tr/weird_budget_behavior/ troubleshooting hledger bal --budget
 
@@ -20,6 +20,7 @@ and enables thee to stop them and control thy expenditures for definite and grat
 
 (Pre-allocating funds and controlling spending.)
 
+- [hledger.org > Budgeting and forecasting (2018) > Envelope budgeting](https://hledger.org/budgeting-and-forecasting.html#envelope-budgeting)
 - [Jeremy Bush: hledger-envelope-budget](https://github.com/zombor/hledger-envelope-budget) ([discussion](https://www.reddit.com/r/plaintextaccounting/comments/r4ah79/envelope_budgeting_in_hledger_without_virtuals/))
 - [reddit: New blogpost: Budgeting for annual expenses with Hledger](https://www.reddit.com/r/plaintextaccounting/comments/l9aiup/new_blogpost_budgeting_for_annual_expenses_with/)
 - [Michael Walker: Personal Finance](https://memo.barrucadu.co.uk/personal-finance.html)
