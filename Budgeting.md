@@ -10,8 +10,8 @@ and enables thee to stop them and control thy expenditures for definite and grat
 (Setting per-period goals and tracking performance.)
 
 - [Ledger: Budgeting](http://www.ledger-cli.org/3.0/doc/ledger3.html#Budgeting)
-- [hledger manual > Budget report](https://hledger.org/hledger.html#budget-report)
 - [hledger.org > Budgeting and forecasting (2018) > Goal-based budgeting](https://hledger.org/budgeting-and-forecasting.html#goal-based-budgeting)
+- [hledger manual > Budget report](https://hledger.org/hledger.html#budget-report)
 - [reddit: simple yearly budget example](https://www.reddit.com/r/plaintextaccounting/comments/e5sl1m/advice_on_projectionsforecasts/)
 - [budget_report](https://github.com/sulemankm/budget_report) budget reporting with beancount
 - https://www.reddit.com/r/plaintextaccounting/comments/s7s1tr/weird_budget_behavior/ troubleshooting hledger bal --budget
