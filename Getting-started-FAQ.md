@@ -5,7 +5,7 @@
 Here are some [PTA app comparisons](https://plaintextaccounting.org#pta-app-comparisons).
 Also:
 
-- SM opinions on hledger for new users: <https://fosstodon.org/@ellane@pkm.social/110120845522951139>
+- [SM opinions on hledger for new users](https://fosstodon.org/@ellane@pkm.social/110120845522951139)
   (2023)
 - [hledger and Ledger](https://hledger.org/ledger.html) &
   [hledger and other software](https://hledger.org/cookbook.html#other-software)
