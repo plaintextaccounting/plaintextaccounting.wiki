@@ -4,11 +4,11 @@
 
 There are some [comparisons](https://plaintextaccounting.org#pta-app-comparisons), including
 
-- [Beancount docs > A Comparison of Beancount and Ledger](https://beancount.github.io/docs/a_comparison_of_beancount_and_ledger_hledger.html) and hledger
-  (out of date, with inaccuracies)
-
-- [hledger FAQ > hledger and other things](https://hledger.org/faq.html#hledger-and-other-things)
+- [hledger FAQ > hledger and other software](https://hledger.org/faq.html#hledger-and-other-software)
   (last updated 2022)
+
+- [Beancount docs > A Comparison of Beancount and Ledger](https://beancount.github.io/docs/a_comparison_of_beancount_and_ledger_hledger.html) and hledger
+  (out of date, inaccurate)
 
 We all have opinions - ask for them in chat or search the reddit / mail lists / web.
 Circa 2022 I hope it's fair to say, without my bias showing:
