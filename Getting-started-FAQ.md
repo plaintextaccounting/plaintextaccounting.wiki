@@ -9,7 +9,7 @@ Also:
   [1](https://fosstodon.org/@simonmic/110120922501551538),
   [2](https://fosstodon.org/@simonmic/110121062273305312)
   (2023)
-- [hledger and Ledger](https://hledger.org/ledger.html),
+- [hledger and Ledger](https://hledger.org/ledger.html) &
   [hledger and other software](https://hledger.org/cookbook.html#other-software)
   (2023)
 - [A Comparison of Beancount and Ledger](https://beancount.github.io/docs/a_comparison_of_beancount_and_ledger_hledger.html)
