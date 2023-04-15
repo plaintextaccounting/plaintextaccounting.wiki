@@ -2,13 +2,18 @@
 
 ### Ledger, hledger, beancount, etc. - which should I choose ?
 
-There are some [comparisons](https://plaintextaccounting.org#pta-app-comparisons), including
+Here are some [PTA app comparisons](https://plaintextaccounting.org#pta-app-comparisons).
+Also:
 
-- [hledger FAQ > hledger and other software](https://hledger.org/faq.html#hledger-and-other-software)
-  (last updated 2022)
-
-- [Beancount docs > A Comparison of Beancount and Ledger](https://beancount.github.io/docs/a_comparison_of_beancount_and_ledger_hledger.html) and hledger
-  (out of date, some inaccuracies)
+- SM opinions on hledger for new users
+  [1](https://fosstodon.org/@simonmic/110120922501551538),
+  [2](https://fosstodon.org/@simonmic/110121062273305312)
+  (2023)
+- [hledger and Ledger](https://hledger.org/ledger.html),
+  [hledger and other software](https://hledger.org/cookbook.html#other-software)
+  (2023)
+- [A Comparison of Beancount and Ledger](https://beancount.github.io/docs/a_comparison_of_beancount_and_ledger_hledger.html)
+  (2014)
 
 We all have opinions - ask for them in chat or search the reddit / mail lists / web.
 Circa 2022 I hope it's fair to say, without my bias showing:
