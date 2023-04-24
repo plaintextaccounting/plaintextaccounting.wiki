@@ -39,7 +39,7 @@ The plaintextaccounting.org site was started in 2016 to help keep track of it al
 ### What are some characteristics of Plain Text Accounting ?
 
 Accounting data is valuable;
-we want to know that it will be accessible for ever - even without specific accounting software.
+we want to know that it will be accessible for ever - even without software (you can keep paper copies).
 We want to know when it changes, and revision-control it.
 We want to search and manipulate it efficiently.
 So, we store it as human-readable 
