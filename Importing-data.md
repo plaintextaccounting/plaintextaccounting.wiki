@@ -3,7 +3,7 @@
 - [hledger: Convert CSV files](https://hledger.org/convert-csv-files.html)
 - [Beancount: Importing External Data in Beancount](https://docs.google.com/document/d/11EwQdujzEo2cxqaF5PgxCEZXWfKKQCYSMfdJowp_1S8)
 - [Beancount: Prices in Beancount](https://docs.google.com/document/d/1thYRAMell_QT1Da1F_laprSs6BlROZjyK_h3V8qHW9c)
-- [Payment matching done right](https://tomszilagyi.github.io/payment-matching/)
+- [Payment matching done right](https://tomscii.sig7.se/payment-matching/)
 - ["Full-fledged hledger" tutorial](https://github.com/adept/full-fledged-hledger)
 - ["Hledger Flow" tutorial/slideshow](https://github.com/apauley/hledger-flow)
 - [Data import/conversion tools](https://plaintextaccounting.org/#data-importconversion)
