@@ -1,4 +1,4 @@
-Let's make this a no-brainer, obviously necessary step, please help.
+Let's make this a no-brainer everywhere - please help.
 
 ## See also
 - How To Avoid A Climate Disaster by Bill Gates, useful definitions of carbon emissions
