@@ -36,3 +36,8 @@ Optionally modify that number based on the flight's efficiency rating.
 (These can be seen in flight planners such as Google's.)
 
 We need a way to use that tag as the amount (or an amount modifier. `--amount 'amount * tag(carbon)'` ?)
+
+## Waste accounting
+
+- [Waste and recycling tracking](https://www.flypig.co.uk/waste) 
+  - [A Year Being Human: Inputs and Outputs](https://www.flypig.co.uk/list?&list_id=830&list=blog), 2023
