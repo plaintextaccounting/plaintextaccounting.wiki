@@ -1,16 +1,34 @@
 Eco accounting means taking account of all impacts on surrounding ecologies - particularly environment and society.
 Let's make this a no-brainer everywhere - please help.
 
-*This page is currently hosted at https://wiki.plaintextaccounting.org/Eco-accounting (on github), uses Plain Text Accounting in examples, and is a small view of the topic from the PTA perspective.  Of course the topic is large, not PTA-specific, and deserves its own site, but since I found no https://ecoaccounting.org I have set up that domain to redirect here. Domainers, the domain is not for sale. Respected environmental organisations with a better use for this domain, feel free to chat.*
+*This page is currently hosted at https://wiki.plaintextaccounting.org/Eco-accounting (on github), 
+uses Plain Text Accounting in examples, and is a small view of the topic from the PTA perspective.
+Of course the topic is large, not PTA-specific, and deserves its own site, but since I found no 
+https://ecoaccounting.org I have set up that domain to redirect here. Domainers, the domain is not for sale.
+Respected environmental organisations with a better use for this domain, feel free to chat.*
 
 ## Reference
-- How To Avoid A Climate Disaster by Bill Gates, useful definitions of carbon emissions
+A small random list of background resources:
+
+- How To Avoid A Climate Disaster, Bill Gates - useful definitions of carbon emissions
 - https://en.wikipedia.org/wiki/Greenhouse_gas_emissions
 - https://en.wikipedia.org/wiki/Carbon_footprint
 - https://en.wikipedia.org/wiki/Carbon_accounting
 - https://en.wikipedia.org/wiki/Environmental_accounting
 - https://en.wikipedia.org/wiki/Environmental_economics
 - https://en.wikipedia.org/wiki/Ecological_economics
+
+## Environmental Cost-Benefit Report
+
+In current times, most human endeavours should maintain and publish an environmental cost/benefit report. 
+The naming might vary in english; "Environment Impact Report" is familiar, but can sound more dull and scary.
+"Climate Impact Report" is more punchy, but also less general.
+
+"Cost" means some environmental impact such as resources used (energy, water, land..)
+or undesirable waste generated (carbon dioxide, toxins, heat, noise, harm..).
+
+No matter how approximate, any such report is better than nothing; 
+it builds awareness and know-how, it allows comparison and trend analysis, and it can be continually improved.
 
 ## Carbon accounting
 
