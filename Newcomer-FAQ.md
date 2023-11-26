@@ -89,7 +89,7 @@ Also:
 - keeping accounts on paper
 - using a bookkeeper/accountant.
 
-### What are the advantages over traditional (Free/open-source) accounting software, like GnuCash?
+### What are the advantages over other GUI-based free/open-source accounting software like GnuCash?
 
 <!-- https://www.reddit.com/r/plaintextaccounting/comments/dboxgx/what_are_the_advantages_of_ledger_and_the_likes/ -->
 
@@ -146,6 +146,14 @@ In addition to the advantages above, being Free or Open Source software helps en
 - No lockin - your data remains accessible, and there are no yearly fees.
 - You can fix, enhance and port the software.
 - The software is more portable, scriptable, and lightweight.
+
+### What are the advantages over spreadsheets?
+
+- Recording complex transactions (double entry, arbitrary splits) is harder in spreadsheets
+- Spreadsheets get unwieldy as you accumulate a lot of transactions over a long period of time.
+- Spreadsheets are so flexible that each one is unique; common community-wide format, documentation, error checking workflows etc. is not feasible
+- The usual advantages of plain text mentioned above (longevity, readability, version control etc.)
+  (There are also plain text spreadsheets, but they are probably less readable and/or less featureful.)
 
 ### Where can I read more discussion of this approach ?
 
